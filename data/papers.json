@@ -1,70 +1,6 @@
 {
- "asof": "27/11/2026",
+ "asof": "28/11/2026",
  "items": [
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "General-Purpose Decision Models for AI Configuration Tuning",
-   "url": "https://arxiv.org/abs/2611.33190",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-   "url": "https://arxiv.org/abs/2611.33563",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses",
-   "url": "https://arxiv.org/abs/2611.33735",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
-   "url": "https://arxiv.org/abs/2611.34247",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI",
-   "url": "https://arxiv.org/abs/2611.34563",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Quantum Machine Learning for Signature Forgery Detection",
-   "url": "https://arxiv.org/abs/2611.33163",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "The Detour Is the Danger: Preserving Security During LLM Agent Recovery",
-   "url": "https://arxiv.org/abs/2611.33605",
-   "date": "27/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
-   "url": "https://arxiv.org/abs/2611.34099",
-   "date": "27/11"
-  },
   {
    "p": 5,
    "tag": "AI",
@@ -136,14 +72,6 @@
    "title": "FEDS Paper: Measuring Consumption with Credit Card Data: Benchmarking and Beyond",
    "url": "https://www.federalreserve.gov/econres/feds/measuring-consumption-with-credit-card-data-benchmarking-and-beyond.htm",
    "date": "30/10"
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "Fed (FEDS)",
-   "title": "FEDS Paper: Inattentive Price Setting and Inflation Under Fiscal Policy Uncertainty",
-   "url": "https://www.federalreserve.gov/econres/feds/inattentive-price-setting-and-inflation-under-fiscal-policy-uncertainty.htm",
-   "date": "13/10"
   },
   {
    "p": 4,
