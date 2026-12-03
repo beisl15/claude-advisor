@@ -1,125 +1,117 @@
 {
- "asof": "02/12/2026",
+ "asof": "03/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier",
-   "url": "https://arxiv.org/abs/2612.00902",
-   "date": "02/12"
+   "title": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
+   "url": "https://arxiv.org/abs/2612.02996",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
-   "url": "https://arxiv.org/abs/2612.00544",
-   "date": "02/12"
+   "title": "Scaling Past Memorization",
+   "url": "https://arxiv.org/abs/2612.03106",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
-   "url": "https://arxiv.org/abs/2612.01811",
-   "date": "02/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Resource Adequacy with Renewables and Storage -- Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage",
-   "url": "https://arxiv.org/abs/2612.01840",
-   "date": "02/12"
-  },
-  {
-   "p": 5,
-   "tag": "BR/EM",
-   "src": "arXiv q-fin",
-   "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-   "url": "https://arxiv.org/abs/2612.02245",
-   "date": "02/12"
+   "title": "Multilingual Content Production with AI Assistance",
+   "url": "https://arxiv.org/abs/2612.03978",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Economic Depreciation of Artificial Intelligence Capital",
-   "url": "https://arxiv.org/abs/2601.12339",
-   "date": "02/12"
+   "title": "Advancing AI Capabilities and Evolving Labor Outcomes",
+   "url": "https://arxiv.org/abs/2507.08244",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Economics of Builder Saturation in Digital Markets",
-   "url": "https://arxiv.org/abs/2603.23685",
-   "date": "02/12"
+   "title": "Generative AI in Higher Education: Evidence from a Liberal Arts College",
+   "url": "https://arxiv.org/abs/2508.00717",
+   "date": "03/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Mining Meaning: Measurement Error in AI-Assisted Literature Reviews",
+   "url": "https://arxiv.org/abs/2609.27686",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
-   "url": "https://arxiv.org/abs/2612.00095",
-   "date": "02/12"
+   "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+   "url": "https://arxiv.org/abs/2612.03130",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
-   "url": "https://arxiv.org/abs/2612.00384",
-   "date": "02/12"
+   "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+   "url": "https://arxiv.org/abs/2612.03136",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
-   "url": "https://arxiv.org/abs/2612.00613",
-   "date": "02/12"
+   "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+   "url": "https://arxiv.org/abs/2612.03187",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ArkBench: Can Agents Discover Synergy in Combinatorial Decision Spaces?",
-   "url": "https://arxiv.org/abs/2612.00888",
-   "date": "02/12"
+   "title": "MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation",
+   "url": "https://arxiv.org/abs/2612.03341",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
-   "url": "https://arxiv.org/abs/2612.01018",
-   "date": "02/12"
+   "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation",
+   "url": "https://arxiv.org/abs/2612.03981",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Prompt-Induced Residual Trajectories: A Schema-Free Framework for Latent Dimension Discovery with Large Language Models",
-   "url": "https://arxiv.org/abs/2612.01493",
-   "date": "02/12"
+   "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
+   "url": "https://arxiv.org/abs/2612.02465",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "One Forecast, One World: Adaptive Evidence Reasoning for Context-Aware Time Series Forecasting",
-   "url": "https://arxiv.org/abs/2612.01737",
-   "date": "02/12"
+   "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+   "url": "https://arxiv.org/abs/2612.02472",
+   "date": "03/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Collaborative AI agents uncover compact symbolic patterns in human behaviour",
-   "url": "https://arxiv.org/abs/2612.01742",
-   "date": "02/12"
+   "title": "AI Agents Enable Mass Profiling",
+   "url": "https://arxiv.org/abs/2612.02638",
+   "date": "03/12"
   },
   {
    "p": 5,
@@ -157,9 +149,17 @@
    "p": 4,
    "tag": "Equities",
    "src": "arXiv q-fin",
-   "title": "Super- and Quadratic-Hedging Mean-Field Games as Risk Aversion Limits of Portfolio Games",
-   "url": "https://arxiv.org/abs/2612.00558",
-   "date": "02/12"
+   "title": "Principles of Cooperative Pricing in Insurance",
+   "url": "https://arxiv.org/abs/2612.02801",
+   "date": "03/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin",
+   "url": "https://arxiv.org/abs/2612.03609",
+   "date": "03/12"
   },
   {
    "p": 4,
