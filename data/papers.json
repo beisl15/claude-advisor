@@ -1,134 +1,6 @@
 {
- "asof": "04/12/2026",
+ "asof": "05/12/2026",
  "items": [
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
-   "url": "https://arxiv.org/abs/2612.05165",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",
-   "url": "https://arxiv.org/abs/2612.05850",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
-   "url": "https://arxiv.org/abs/2612.04972",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
-   "url": "https://arxiv.org/abs/2612.05014",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
-   "url": "https://arxiv.org/abs/2612.05866",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Randomness in large language models: What researchers need to know (and report)",
-   "url": "https://arxiv.org/abs/2607.24372",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
-   "url": "https://arxiv.org/abs/2612.01811",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "BR/EM",
-   "src": "arXiv q-fin",
-   "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-   "url": "https://arxiv.org/abs/2612.02245",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-   "url": "https://arxiv.org/abs/2612.04464",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Intelligence as a Resource",
-   "url": "https://arxiv.org/abs/2612.04545",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
-   "url": "https://arxiv.org/abs/2612.04951",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-   "url": "https://arxiv.org/abs/2612.05143",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
-   "url": "https://arxiv.org/abs/2612.05227",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
-   "url": "https://arxiv.org/abs/2612.05484",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
-   "url": "https://arxiv.org/abs/2612.05542",
-   "date": "04/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
-   "url": "https://arxiv.org/abs/2612.05544",
-   "date": "04/12"
-  },
   {
    "p": 5,
    "tag": "AI",
@@ -136,6 +8,30 @@
    "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
    "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
    "date": "12/11"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
+   "url": "https://www.nber.org/papers/w36078#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+   "url": "https://www.nber.org/papers/w36083#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
+   "url": "https://www.nber.org/papers/w36084#fromrss",
+   "date": ""
   },
   {
    "p": 4,
@@ -154,6 +50,22 @@
    "date": "30/10"
   },
   {
+   "p": 4,
+   "tag": "Equities",
+   "src": "NBER",
+   "title": "A Macroeconomic Model of the Cross-Section of Currencies -- by Aleksei Oskolkov, Diego J. Perez",
+   "url": "https://www.nber.org/papers/w36066#fromrss",
+   "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "NBER",
+   "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
+   "url": "https://www.nber.org/papers/w36067#fromrss",
+   "date": ""
+  },
+  {
    "p": 3,
    "tag": "Banks/Fintech",
    "src": "Fed (FEDS)",
@@ -168,6 +80,30 @@
    "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
    "url": "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
    "date": "23/11"
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg",
+   "url": "https://www.nber.org/papers/w36063#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
+   "url": "https://www.nber.org/papers/w36068#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+   "url": "https://www.nber.org/papers/w36077#fromrss",
+   "date": ""
   }
  ]
 }
