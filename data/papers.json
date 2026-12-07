@@ -1,6 +1,102 @@
 {
- "asof": "06/12/2026",
+ "asof": "07/12/2026",
  "items": [
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "arXiv q-fin",
+   "title": "Nonlinear range accruals under time-dependent local volatility",
+   "url": "https://arxiv.org/abs/2612.06837",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "arXiv q-fin",
+   "title": "cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable Layer for Parametric Cone Programs",
+   "url": "https://arxiv.org/abs/2612.07035",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+   "url": "https://arxiv.org/abs/2612.07863",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Randomness in large language models: What researchers need to know (and report)",
+   "url": "https://arxiv.org/abs/2607.24372",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "OwnPI: Your Own Principal Investigator",
+   "url": "https://arxiv.org/abs/2612.06341",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Foundation Modeling for Payment Intelligence",
+   "url": "https://arxiv.org/abs/2612.06555",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+   "url": "https://arxiv.org/abs/2612.06715",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+   "url": "https://arxiv.org/abs/2612.06759",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+   "url": "https://arxiv.org/abs/2612.07372",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Three Types of Cost-Aware LLM Routing",
+   "url": "https://arxiv.org/abs/2612.07500",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+   "url": "https://arxiv.org/abs/2612.07503",
+   "date": "07/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "url": "https://arxiv.org/abs/2612.07926",
+   "date": "07/12"
+  },
   {
    "p": 5,
    "tag": "AI",
@@ -13,25 +109,49 @@
    "p": 5,
    "tag": "AI",
    "src": "NBER",
-   "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
-   "url": "https://www.nber.org/papers/w36078#fromrss",
+   "title": "The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+   "url": "https://www.nber.org/papers/w35995#fromrss",
    "date": ""
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "NBER",
-   "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
-   "url": "https://www.nber.org/papers/w36083#fromrss",
+   "title": "Structural Macroeconomics with AI Agents -- by Antonio Coppola, Andreas Schaab",
+   "url": "https://www.nber.org/papers/w36089#fromrss",
    "date": ""
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "NBER",
-   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
-   "url": "https://www.nber.org/papers/w36084#fromrss",
+   "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI -- by Joshua S. Gans, Peter Landry",
+   "url": "https://www.nber.org/papers/w36094#fromrss",
    "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "arXiv q-fin",
+   "title": "Persons or institutions? Novelty in the ECB's monetary policy statements",
+   "url": "https://arxiv.org/abs/2612.07188",
+   "date": "07/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
+   "url": "https://arxiv.org/abs/2612.07502",
+   "date": "07/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model",
+   "url": "https://arxiv.org/abs/2612.07739",
+   "date": "07/12"
   },
   {
    "p": 4,
@@ -51,19 +171,35 @@
   },
   {
    "p": 4,
-   "tag": "Equities",
+   "tag": "Macro/Rates",
    "src": "NBER",
-   "title": "A Macroeconomic Model of the Cross-Section of Currencies -- by Aleksei Oskolkov, Diego J. Perez",
-   "url": "https://www.nber.org/papers/w36066#fromrss",
+   "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods -- by Guillaume Bazot, Eric Monnet, Matthias Morys",
+   "url": "https://www.nber.org/papers/w36088#fromrss",
+   "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "NBER",
+   "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh -- by Yusuke Kuroishi, Cameron LaPoint, Yuhei Miyauchi",
+   "url": "https://www.nber.org/papers/w36108#fromrss",
    "date": ""
   },
   {
    "p": 4,
    "tag": "Equities",
    "src": "NBER",
-   "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
-   "url": "https://www.nber.org/papers/w36067#fromrss",
+   "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit -- by Anthony A. Braga, Philip J. Cook, Ajenai Clemmons, Lisa Barao, Aaron Chalfin, John MacDonald, Ben Struhl",
+   "url": "https://www.nber.org/papers/w36109#fromrss",
    "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "arXiv q-fin",
+   "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+   "url": "https://arxiv.org/abs/2612.06476",
+   "date": "07/12"
   },
   {
    "p": 3,
@@ -83,26 +219,26 @@
   },
   {
    "p": 3,
-   "tag": "Trade/Geo",
+   "tag": "Productivity",
    "src": "NBER",
-   "title": "Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg",
-   "url": "https://www.nber.org/papers/w36063#fromrss",
+   "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution -- by Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan",
+   "url": "https://www.nber.org/papers/w36090#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "The Rise of the Contract Workforce in U.S. Manufacturing -- by Matthew Dey, Susan N. Houseman",
+   "url": "https://www.nber.org/papers/w36093#fromrss",
    "date": ""
   },
   {
    "p": 3,
    "tag": "Trade/Geo",
    "src": "NBER",
-   "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
-   "url": "https://www.nber.org/papers/w36068#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Trade/Geo",
-   "src": "NBER",
-   "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
-   "url": "https://www.nber.org/papers/w36077#fromrss",
+   "title": "Relationships and Responsibility -- by Laura E. Boudreau, Julia Cajal-Grossi, Canyon Can, Rocco Macchiavello",
+   "url": "https://www.nber.org/papers/w36102#fromrss",
    "date": ""
   }
  ]
