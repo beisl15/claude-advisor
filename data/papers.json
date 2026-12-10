@@ -1,133 +1,117 @@
 {
- "asof": "08/12/2026",
+ "asof": "10/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026",
-   "url": "https://arxiv.org/abs/2612.08082",
-   "date": "08/12"
+   "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
+   "url": "https://arxiv.org/abs/2612.13003",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?",
-   "url": "https://arxiv.org/abs/2612.08107",
-   "date": "08/12"
+   "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+   "url": "https://arxiv.org/abs/2612.13560",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages",
-   "url": "https://arxiv.org/abs/2612.09717",
-   "date": "08/12"
+   "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+   "url": "https://arxiv.org/abs/2612.11774",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
-   "url": "https://arxiv.org/abs/2612.09851",
-   "date": "08/12"
+   "title": "Should I State or Should I Show? Aligning AI with Human Preferences",
+   "url": "https://arxiv.org/abs/2603.29317",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Exposed does not mean hosed: understanding AI potential at work",
-   "url": "https://arxiv.org/abs/2612.11288",
-   "date": "08/12"
+   "title": "Interpretable Systematic Risk around the Clock",
+   "url": "https://arxiv.org/abs/2604.13458",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
-   "url": "https://arxiv.org/abs/2612.10760",
-   "date": "08/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Tensor train representations of Greeks for Fourier-based pricing of multi-asset options",
-   "url": "https://arxiv.org/abs/2507.08482",
-   "date": "08/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "The Economics of AI Quality: When Is Partial Automation Cost-Minimizing?",
-   "url": "https://arxiv.org/abs/2603.29121",
-   "date": "08/12"
+   "title": "Training decision models for simulating human respondents",
+   "url": "https://arxiv.org/abs/2611.31613",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-   "url": "https://arxiv.org/abs/2612.08245",
-   "date": "08/12"
+   "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
+   "url": "https://arxiv.org/abs/2612.12118",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
-   "url": "https://arxiv.org/abs/2612.08332",
-   "date": "08/12"
+   "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+   "url": "https://arxiv.org/abs/2612.12320",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
-   "url": "https://arxiv.org/abs/2612.08353",
-   "date": "08/12"
+   "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+   "url": "https://arxiv.org/abs/2612.12333",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
-   "url": "https://arxiv.org/abs/2612.08464",
-   "date": "08/12"
+   "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+   "url": "https://arxiv.org/abs/2612.12514",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation",
-   "url": "https://arxiv.org/abs/2612.08466",
-   "date": "08/12"
+   "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+   "url": "https://arxiv.org/abs/2612.12909",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents",
-   "url": "https://arxiv.org/abs/2612.09034",
-   "date": "08/12"
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+   "url": "https://arxiv.org/abs/2612.13082",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
-   "url": "https://arxiv.org/abs/2612.09097",
-   "date": "08/12"
+   "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+   "url": "https://arxiv.org/abs/2612.13230",
+   "date": "09/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Formal Libraries Amplify AI Reasoning: A First Empirical Study with CSLib",
-   "url": "https://arxiv.org/abs/2612.09110",
-   "date": "08/12"
+   "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+   "url": "https://arxiv.org/abs/2612.13350",
+   "date": "09/12"
   },
   {
    "p": 5,
@@ -136,6 +120,22 @@
    "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
    "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
    "date": "12/11"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+   "url": "https://arxiv.org/abs/2612.12087",
+   "date": "09/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
+   "url": "https://arxiv.org/abs/2612.12578",
+   "date": "09/12"
   },
   {
    "p": 4,
