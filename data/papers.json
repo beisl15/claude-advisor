@@ -1,117 +1,117 @@
 {
- "asof": "10/12/2026",
+ "asof": "11/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
-   "url": "https://arxiv.org/abs/2612.13003",
-   "date": "09/12"
+   "title": "Structural Macroeconomics with AI Agents",
+   "url": "https://arxiv.org/abs/2612.14106",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
-   "url": "https://arxiv.org/abs/2612.13560",
-   "date": "09/12"
+   "title": "Who is using AI to code? Global diffusion and impact of generative AI",
+   "url": "https://arxiv.org/abs/2506.08945",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-   "url": "https://arxiv.org/abs/2612.11774",
-   "date": "09/12"
+   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+   "url": "https://arxiv.org/abs/2612.15240",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Should I State or Should I Show? Aligning AI with Human Preferences",
-   "url": "https://arxiv.org/abs/2603.29317",
-   "date": "09/12"
+   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+   "url": "https://arxiv.org/abs/2612.15329",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Interpretable Systematic Risk around the Clock",
-   "url": "https://arxiv.org/abs/2604.13458",
-   "date": "09/12"
+   "title": "Randomness in large language models: What researchers need to know (and report)",
+   "url": "https://arxiv.org/abs/2607.24372",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Training decision models for simulating human respondents",
-   "url": "https://arxiv.org/abs/2611.31613",
-   "date": "09/12"
+   "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+   "url": "https://arxiv.org/abs/2611.37645",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
-   "url": "https://arxiv.org/abs/2612.12118",
-   "date": "09/12"
+   "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+   "url": "https://arxiv.org/abs/2612.13901",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
-   "url": "https://arxiv.org/abs/2612.12320",
-   "date": "09/12"
+   "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+   "url": "https://arxiv.org/abs/2612.14827",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
-   "url": "https://arxiv.org/abs/2612.12333",
-   "date": "09/12"
+   "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+   "url": "https://arxiv.org/abs/2612.14463",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
-   "url": "https://arxiv.org/abs/2612.12514",
-   "date": "09/12"
+   "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
+   "url": "https://arxiv.org/abs/2612.14819",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
-   "url": "https://arxiv.org/abs/2612.12909",
-   "date": "09/12"
+   "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+   "url": "https://arxiv.org/abs/2612.14947",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-   "url": "https://arxiv.org/abs/2612.13082",
-   "date": "09/12"
+   "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+   "url": "https://arxiv.org/abs/2612.15332",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
-   "url": "https://arxiv.org/abs/2612.13230",
-   "date": "09/12"
+   "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
+   "url": "https://arxiv.org/abs/2612.09097",
+   "date": "10/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
-   "url": "https://arxiv.org/abs/2612.13350",
-   "date": "09/12"
+   "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+   "url": "https://arxiv.org/abs/2612.10949",
+   "date": "10/12"
   },
   {
    "p": 5,
@@ -125,17 +125,17 @@
    "p": 4,
    "tag": "Equities",
    "src": "arXiv q-fin",
-   "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
-   "url": "https://arxiv.org/abs/2612.12087",
-   "date": "09/12"
+   "title": "Exploring the Performance of Lightweight LLMs for Portfolio Optimization",
+   "url": "https://arxiv.org/abs/2612.13753",
+   "date": "10/12"
   },
   {
    "p": 4,
    "tag": "Equities",
    "src": "arXiv q-fin",
-   "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
-   "url": "https://arxiv.org/abs/2612.12578",
-   "date": "09/12"
+   "title": "Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions",
+   "url": "https://arxiv.org/abs/2612.14020",
+   "date": "10/12"
   },
   {
    "p": 4,
