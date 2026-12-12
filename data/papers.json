@@ -1,117 +1,133 @@
 {
- "asof": "11/12/2026",
+ "asof": "12/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Structural Macroeconomics with AI Agents",
-   "url": "https://arxiv.org/abs/2612.14106",
-   "date": "10/12"
+   "title": "Herd Immunity and Learning Externalities in Markets of Shared Foundation Models",
+   "url": "https://arxiv.org/abs/2612.15545",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Who is using AI to code? Global diffusion and impact of generative AI",
-   "url": "https://arxiv.org/abs/2506.08945",
-   "date": "10/12"
+   "title": "Does Artificial Intelligence Reduce Investor Disagreement? Evidence from Human-AI Interactions Data",
+   "url": "https://arxiv.org/abs/2612.15547",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
-   "url": "https://arxiv.org/abs/2612.15240",
-   "date": "10/12"
+   "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+   "url": "https://arxiv.org/abs/2612.15847",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
-   "url": "https://arxiv.org/abs/2612.15329",
-   "date": "10/12"
+   "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+   "url": "https://arxiv.org/abs/2612.16805",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Randomness in large language models: What researchers need to know (and report)",
-   "url": "https://arxiv.org/abs/2607.24372",
-   "date": "10/12"
+   "title": "Managing AI risk: an insurance perspective",
+   "url": "https://arxiv.org/abs/2612.17089",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
-   "url": "https://arxiv.org/abs/2611.37645",
-   "date": "10/12"
+   "title": "A Consolidated Cost-Latency Decision Framework for LLM Deployments",
+   "url": "https://arxiv.org/abs/2612.15495",
+   "date": "11/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+   "url": "https://arxiv.org/abs/2612.15892",
+   "date": "11/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "AI Disclosures and Fund Return Comovement: Evidence from Public Filings",
+   "url": "https://arxiv.org/abs/2604.03272",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-   "url": "https://arxiv.org/abs/2612.13901",
-   "date": "10/12"
+   "title": "Personal Agent Market with Verification",
+   "url": "https://arxiv.org/abs/2612.15861",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
-   "url": "https://arxiv.org/abs/2612.14827",
-   "date": "10/12"
+   "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+   "url": "https://arxiv.org/abs/2612.16120",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
-   "url": "https://arxiv.org/abs/2612.14463",
-   "date": "10/12"
+   "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+   "url": "https://arxiv.org/abs/2612.16401",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
-   "url": "https://arxiv.org/abs/2612.14819",
-   "date": "10/12"
+   "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+   "url": "https://arxiv.org/abs/2612.16786",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
-   "url": "https://arxiv.org/abs/2612.14947",
-   "date": "10/12"
+   "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+   "url": "https://arxiv.org/abs/2612.16993",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
-   "url": "https://arxiv.org/abs/2612.15332",
-   "date": "10/12"
+   "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.17124",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
-   "url": "https://arxiv.org/abs/2612.09097",
-   "date": "10/12"
+   "title": "Intervened partial replay for multi-turn agent trajectory repair",
+   "url": "https://arxiv.org/abs/2612.17271",
+   "date": "11/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
-   "url": "https://arxiv.org/abs/2612.10949",
-   "date": "10/12"
+   "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+   "url": "https://arxiv.org/abs/2612.15899",
+   "date": "11/12"
   },
   {
    "p": 5,
@@ -123,19 +139,11 @@
   },
   {
    "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Exploring the Performance of Lightweight LLMs for Portfolio Optimization",
-   "url": "https://arxiv.org/abs/2612.13753",
-   "date": "10/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions",
-   "url": "https://arxiv.org/abs/2612.14020",
-   "date": "10/12"
+   "tag": "Macro/Rates",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?",
+   "url": "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
+   "date": "11/12"
   },
   {
    "p": 4,
