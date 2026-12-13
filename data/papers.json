@@ -1,77 +1,13 @@
 {
- "asof": "12/12/2026",
+ "asof": "13/12/2026",
  "items": [
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Herd Immunity and Learning Externalities in Markets of Shared Foundation Models",
-   "url": "https://arxiv.org/abs/2612.15545",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Does Artificial Intelligence Reduce Investor Disagreement? Evidence from Human-AI Interactions Data",
-   "url": "https://arxiv.org/abs/2612.15547",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
-   "url": "https://arxiv.org/abs/2612.15847",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
-   "url": "https://arxiv.org/abs/2612.16805",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Managing AI risk: an insurance perspective",
-   "url": "https://arxiv.org/abs/2612.17089",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "A Consolidated Cost-Latency Decision Framework for LLM Deployments",
-   "url": "https://arxiv.org/abs/2612.15495",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
-   "url": "https://arxiv.org/abs/2612.15892",
-   "date": "11/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "AI Disclosures and Fund Return Comovement: Evidence from Public Filings",
-   "url": "https://arxiv.org/abs/2604.03272",
-   "date": "11/12"
-  },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
    "title": "Personal Agent Market with Verification",
    "url": "https://arxiv.org/abs/2612.15861",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -79,7 +15,7 @@
    "src": "arXiv cs.AI",
    "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
    "url": "https://arxiv.org/abs/2612.16120",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -87,7 +23,7 @@
    "src": "arXiv cs.AI",
    "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
    "url": "https://arxiv.org/abs/2612.16401",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -95,7 +31,7 @@
    "src": "arXiv cs.AI",
    "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
    "url": "https://arxiv.org/abs/2612.16786",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -103,7 +39,7 @@
    "src": "arXiv cs.AI",
    "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
    "url": "https://arxiv.org/abs/2612.16993",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -111,7 +47,7 @@
    "src": "arXiv cs.AI",
    "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
    "url": "https://arxiv.org/abs/2612.17124",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
@@ -119,15 +55,15 @@
    "src": "arXiv cs.AI",
    "title": "Intervened partial replay for multi-turn agent trajectory repair",
    "url": "https://arxiv.org/abs/2612.17271",
-   "date": "11/12"
+   "date": "12/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
-   "url": "https://arxiv.org/abs/2612.15899",
-   "date": "11/12"
+   "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+   "url": "https://arxiv.org/abs/2612.15892",
+   "date": "12/12"
   },
   {
    "p": 5,
