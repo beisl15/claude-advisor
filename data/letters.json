@@ -1,6 +1,20 @@
 {
- "asof": "13/12/2026",
+ "asof": "14/12/2026",
  "items": [
+  {
+   "src": "Dynamo",
+   "title": "Carta 130 - O Tácito do Tempo",
+   "url": "https://www.dynamo.com.br/carta-130-o-tacito-do-tempo/",
+   "date": "14/12/2026",
+   "seen": "2026-12-14"
+  },
+  {
+   "src": "Oaktree (H. Marks)",
+   "title": "Shall We Repeal the Laws of Economics – Part III",
+   "url": "https://www.oaktreecapital.com/insights/memo/shall-we-repeal-the-laws-of-economics---part-iii",
+   "date": "14/12/2026",
+   "seen": "2026-12-14"
+  },
   {
    "src": "Klement on Investing",
    "title": "Success in the UEFA Champions League",
@@ -406,20 +420,6 @@
    "url": "https://klementoninvesting.substack.com/p/on-ai-and-iran-trump-risks-bombing",
    "date": "03/11/2026",
    "seen": "2026-11-03"
-  },
-  {
-   "src": "Klement on Investing",
-   "title": "It’s not you, it’s your AI",
-   "url": "https://klementoninvesting.substack.com/p/its-not-you-its-your-ai",
-   "date": "03/11/2026",
-   "seen": "2026-11-03"
-  },
-  {
-   "src": "Klement on Investing",
-   "title": "Women are their own enemies",
-   "url": "https://klementoninvesting.substack.com/p/women-are-their-own-enemies",
-   "date": "02/11/2026",
-   "seen": "2026-11-02"
   }
  ]
 }
