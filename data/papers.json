@@ -1,5 +1,5 @@
 {
- "asof": "14/12/2026",
+ "asof": "15/12/2026",
  "items": [
   {
    "p": 5,
@@ -32,6 +32,14 @@
    "title": "FEDS Paper: Measuring Consumption with Credit Card Data: Benchmarking and Beyond",
    "url": "https://www.federalreserve.gov/econres/feds/measuring-consumption-with-credit-card-data-benchmarking-and-beyond.htm",
    "date": "30/10"
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability",
+   "url": "https://www.federalreserve.gov/econres/feds/the-iron-rations-of-the-banking-system-liquid-asset-requirements-buffers-and-usability.htm",
+   "date": "14/12"
   },
   {
    "p": 3,
