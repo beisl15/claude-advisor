@@ -5,129 +5,129 @@
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Implementing Topological Data Analysis to Optimize Forecasting of Short-Horizon Volatility in High Frequency Cryptocurrency Markets",
-   "url": "https://arxiv.org/abs/2612.19077",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
-   "url": "https://arxiv.org/abs/2612.19340",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Corporate Bond Valuation with Machine Learning: Model Choice and Investment Performance",
-   "url": "https://arxiv.org/abs/2612.21541",
-   "date": "15/12"
+   "title": "When Fabricated Risk Histories Alter LLM Trading Decisions",
+   "url": "https://arxiv.org/abs/2612.22990",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "Semis",
    "src": "arXiv q-fin",
-   "title": "Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation",
-   "url": "https://arxiv.org/abs/2609.06214",
-   "date": "15/12"
+   "title": "Public warnings elicit little precaution against Bitcoin's quantum vulnerability",
+   "url": "https://arxiv.org/abs/2612.23015",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
-   "url": "https://arxiv.org/abs/2612.19432",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
-   "url": "https://arxiv.org/abs/2612.20338",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "When Experimental Economics Meets Large Language Models: Evidence-based Tactics",
-   "url": "https://arxiv.org/abs/2505.21371",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "QuantaAlpha: An Evolutionary Framework for LLM-Driven Alpha Mining",
-   "url": "https://arxiv.org/abs/2602.07085",
-   "date": "15/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
-   "url": "https://arxiv.org/abs/2612.19943",
-   "date": "15/12"
+   "title": "Lead-Lag Origination for Prioritizing Financial KOL Narratives",
+   "url": "https://arxiv.org/abs/2612.23036",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "Semis",
-   "src": "arXiv cs.AI",
-   "title": "Autonomous Self-Optimization of a Variable-Loop Transformer",
-   "url": "https://arxiv.org/abs/2612.19950",
-   "date": "15/12"
+   "src": "arXiv q-fin",
+   "title": "Higher betting with physical dice: Evidence from a one-shot lottery",
+   "url": "https://arxiv.org/abs/2612.24383",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+   "url": "https://arxiv.org/abs/2612.24667",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "AI Disruption and Falling Costs in Theory Research",
+   "url": "https://arxiv.org/abs/2612.23038",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "WonderEcon: An Interactive LLM-Agent System for Simulating Economies",
+   "url": "https://arxiv.org/abs/2612.24956",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Learning about Markets from Models: Evidence from an AI Hiring Platform",
+   "url": "https://arxiv.org/abs/2611.01226",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
-   "url": "https://arxiv.org/abs/2612.21234",
-   "date": "15/12"
+   "title": "Forecasting AI Adoption Across U.S. States",
+   "url": "https://arxiv.org/abs/2612.23309",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "LaboroAI at LLMs4OL 2026 Tasks Flagship and Reuse: Less is More for LLM-based Ontology Learning",
-   "url": "https://arxiv.org/abs/2612.21402",
-   "date": "15/12"
+   "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+   "url": "https://arxiv.org/abs/2612.23422",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
-   "url": "https://arxiv.org/abs/2612.21640",
-   "date": "15/12"
+   "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+   "url": "https://arxiv.org/abs/2612.23566",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
-   "url": "https://arxiv.org/abs/2612.21758",
-   "date": "15/12"
+   "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+   "url": "https://arxiv.org/abs/2612.23709",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
-   "url": "https://arxiv.org/abs/2612.22002",
-   "date": "15/12"
+   "title": "From mentoring to co-creation: research visions for trustworthy data \\&amp; AI pipelines from the ADBIS 2025 doctoral consortium school",
+   "url": "https://arxiv.org/abs/2612.24091",
+   "date": "16/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.22073",
-   "date": "15/12"
+   "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+   "url": "https://arxiv.org/abs/2612.24873",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions and Opportunities",
+   "url": "https://arxiv.org/abs/2612.23005",
+   "date": "16/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "From Description to Interactive VR Scene: An LLM Agent for Authoring Immersive Experiences",
+   "url": "https://arxiv.org/abs/2612.23044",
+   "date": "16/12"
   },
   {
    "p": 5,
@@ -136,6 +136,14 @@
    "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
    "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
    "date": "12/11"
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: Emergency Lending and Moral Hazard",
+   "url": "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
+   "date": "16/12"
   },
   {
    "p": 4,
