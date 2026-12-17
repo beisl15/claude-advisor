@@ -1,133 +1,93 @@
 {
- "asof": "16/12/2026",
+ "asof": "17/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "When Fabricated Risk Histories Alter LLM Trading Decisions",
-   "url": "https://arxiv.org/abs/2612.22990",
-   "date": "16/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Public warnings elicit little precaution against Bitcoin's quantum vulnerability",
-   "url": "https://arxiv.org/abs/2612.23015",
-   "date": "16/12"
+   "title": "TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators",
+   "url": "https://arxiv.org/abs/2612.25491",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Lead-Lag Origination for Prioritizing Financial KOL Narratives",
-   "url": "https://arxiv.org/abs/2612.23036",
-   "date": "16/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Higher betting with physical dice: Evidence from a one-shot lottery",
-   "url": "https://arxiv.org/abs/2612.24383",
-   "date": "16/12"
+   "title": "Geopolitical Barriers to Globalization",
+   "url": "https://arxiv.org/abs/2509.12084",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
-   "url": "https://arxiv.org/abs/2612.24667",
-   "date": "16/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "AI Disruption and Falling Costs in Theory Research",
-   "url": "https://arxiv.org/abs/2612.23038",
-   "date": "16/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "WonderEcon: An Interactive LLM-Agent System for Simulating Economies",
-   "url": "https://arxiv.org/abs/2612.24956",
-   "date": "16/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Learning about Markets from Models: Evidence from an AI Hiring Platform",
-   "url": "https://arxiv.org/abs/2611.01226",
-   "date": "16/12"
+   "title": "AI in Science: Early Insights",
+   "url": "https://arxiv.org/abs/2609.28504",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Forecasting AI Adoption Across U.S. States",
-   "url": "https://arxiv.org/abs/2612.23309",
-   "date": "16/12"
+   "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+   "url": "https://arxiv.org/abs/2612.25399",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
-   "url": "https://arxiv.org/abs/2612.23422",
-   "date": "16/12"
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-   "url": "https://arxiv.org/abs/2612.23566",
-   "date": "16/12"
+   "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+   "url": "https://arxiv.org/abs/2612.26048",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
-   "url": "https://arxiv.org/abs/2612.23709",
-   "date": "16/12"
+   "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
+   "url": "https://arxiv.org/abs/2612.26993",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "From mentoring to co-creation: research visions for trustworthy data \\&amp; AI pipelines from the ADBIS 2025 doctoral consortium school",
-   "url": "https://arxiv.org/abs/2612.24091",
-   "date": "16/12"
+   "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
+   "url": "https://arxiv.org/abs/2612.25240",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-   "url": "https://arxiv.org/abs/2612.24873",
-   "date": "16/12"
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+   "url": "https://arxiv.org/abs/2612.25872",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions and Opportunities",
-   "url": "https://arxiv.org/abs/2612.23005",
-   "date": "16/12"
+   "title": "LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization",
+   "url": "https://arxiv.org/abs/2612.25975",
+   "date": "17/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "From Description to Interactive VR Scene: An LLM Agent for Authoring Immersive Experiences",
-   "url": "https://arxiv.org/abs/2612.23044",
-   "date": "16/12"
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "url": "https://arxiv.org/abs/2612.26190",
+   "date": "17/12"
   },
   {
    "p": 5,
@@ -136,6 +96,46 @@
    "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
    "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
    "date": "12/11"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance",
+   "url": "https://arxiv.org/abs/2612.25190",
+   "date": "17/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Dynamic Valuation of Intangible Assets: A Hierarchical Data-Driven Framework for Patent Portfolio Valuation",
+   "url": "https://arxiv.org/abs/2612.25193",
+   "date": "17/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Field theory and intrinsic metric of the implied volatility surface",
+   "url": "https://arxiv.org/abs/2612.25552",
+   "date": "17/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Robust hedging of variance-budget claims with fixed-date variance options",
+   "url": "https://arxiv.org/abs/2612.26659",
+   "date": "17/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy",
+   "url": "https://arxiv.org/abs/2612.26674",
+   "date": "17/12"
   },
   {
    "p": 4,

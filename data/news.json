@@ -1,169 +1,235 @@
 {
- "asof": "16/12/2026",
+ "asof": "17/12/2026",
  "items": [
   {
    "region": "US",
    "p": 5,
    "tag": "NVDA",
-   "src": "Investing.com",
-   "title": "New York AG probes Nvidia board’s knowledge of Huang affairs, source says",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://www.investing.com/news/stock-market-news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-source-says-5090301",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "NVDA",
    "src": "The Motley Fool",
-   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
+   "title": "Why Nvidia Stock Just Popped",
    "resumo": "",
    "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDFiYlpBdkFjYTJ5UVkzMVhTN2xqZU45MWhzU25vZkM2Zk9CNTh5SXNYdDF1SmpyWVJOUkJIUEIzdWRMekd1Z0lSSms1SWYwY1pTWTg4NGJnY0xPbWN3VWhKZzFMQjd0WHpZTUxlTHRkeDItRlV3SXp3bTUtdDZER1o5aFhXbFM2b25QbFNSOXVxbjZLLTVySg?oc=5",
-   "date": "16/12"
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWjYxa2NUOHNYMDk0dTFuMURWbGRKR3hJYlp2NHVMZU9vYWNIa21SaXhlNUQyM3ZFeUc2VlNtWWJnUURMN2J1Y1VSb09kRkltM1lUbUk2eXZPRWx6MTNpRGZOQXdSblN4REJ1Y1VKdW5zMUZFYlVObmdIYw?oc=5",
+   "date": "17/12"
   },
   {
    "region": "US",
    "p": 5,
-   "tag": "NVDA",
-   "src": "Benzinga",
-   "title": "Nvidia Stock Drops Below 200-Week Moving Average for First Time Since ChatGPT: Is the Bottom Now in?",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEVqbnBDWFdMc05YaS1fMXhQQ0ZNSnl3S0RXbzJOaGFBVGpyRTJrZUg0RF84d1UycUtYZEVaRnN1MkpCcTNqalNOTjJzQXdWM1RGRm1MdjdKcWtfWHJIaEhIQ1FrTlZsRzE4ZE43WTN2V2duX0RmRG1mQnRJRjRZR2c0c1dyTWc4QmdLTWtPOFhOZDZCUlFIbDRxRGY5bEdZeGt1R1lZMEJFVVlfU1E?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "MU · ASML · Earnings",
+   "tag": "AMD",
    "src": "Investing.com",
-   "title": "Micron, Accenture, Nike, and more set to report earnings Thursday",
+   "title": "Nvidia and AMD among market cap stock movers on Thursday",
    "resumo": "",
-   "prov": "Relevant to MU · ASML · Earnings.",
-   "url": "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741",
-   "date": "16/12"
+   "prov": "Relevant to AMD.",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNejFQdnFkZ08yTjVYd05qcFVUUEdUclR6MXBreDZMempUQlFXNm1UcnBYNVVRQVc5bVM5R2FtVkdqcVA1b0V3YUNOTl9NWURpM2xuZWpNUThObkNFaTg0dEV6bDVsVHlPdHV6R0lRQUp4cFJOa0lGV0RqMHVIcU5KSXFqVk1icW1ReG1jb3RwN2ZNLXY4cHN2LThWT1BDOWFJZldyOTVjanlKNDQtcTAzb0IzQ2k3OUpQdnc?oc=5",
+   "date": "17/12"
   },
   {
    "region": "US",
    "p": 5,
-   "tag": "NVDA",
-   "src": "TradingView",
-   "title": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRVNJaFFyYTEtNkZncXliNXNLUnNOU1NKcXNkOUdYbWM5aHc0UWduNk1kd2dweTlRMWE2UEZoQ09BVm1lN3EtT3E5WUswT3FqSGh1TDNpbURwZlhocWdCVzRxb0p6OU1FWnhDY1NPSzBmVlZZQnZrUUd2OGxZQkxTYTRHc0F1X296ams1UDJqYTdGbTdJeVl3aUU3NXdSNzQzcUlFZElLM0lRRlZjM2ppZF9reTFZSjlldkpUcTIta3J3VWNlbWZvd2R5SEdFLUMzLXhwQ3piSzE3Mm9xd3N4X2tLVHdUS1FQbXc?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "ORCL · Earnings",
+   "tag": "AMD",
    "src": "Investing.com UK",
-   "title": "Oracle stock price target kept at $184 by Goldman Sachs after earnings beat",
+   "title": "Nvidia and AMD among market cap stock movers on Thursday By Investing.com",
    "resumo": "",
-   "prov": "Relevant to ORCL · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQUtWLV8yMkUzR2J3ZUk2bjNxTFBPdUNkTmxPOWZJd1BqOXM5REd4RlpLal9oU0Y1Sk11UzloLXlVcUFDNnBNcEN1TjIzb0Q0QWJPMG1Gek96QzVycXo5TV9ITXB3UEZjMWpWTTdoeHkyZ1RVdmc0QU40ZTJRLUpnYW41cW5yQTFZTG92WkdOOVhYMjVoeG1SRUMtRDVHLUYyUEs1aXd0RFRjZmNXeElUaU5uaklPNzV1WDFTTldYNFRRZjlzVDZiX19IQkNjVDFt?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "MU · Earnings",
-   "src": "TradingView",
-   "title": "Micron Stocks Jump 5.55% Ahead of Thursday Earnings as HBM Bonding Report Surfaces",
-   "resumo": "",
-   "prov": "Relevant to MU · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlZQZHl2V0p4UjBqeE1CWVRzMGFwUVdJZHVIbXVwMWNwTFhXWHlvaFpfemExN2tLdUdtNmVCUXY3LTBHVHJncVd5czVPWE5mWlZNYU5jbHRUX2hjSmdCU3JhWUcxblhXRUFfSlZ4VElyLXloam82S2VYTzJ6Nkk4ZWJPRHBIUlk2UnhuU2ZFWDJpRXpGVkFhaEFyY1VCWWpDd0k0d0lwY1VnT3kzbVdMaXY3dnVwc0hqd1puSVRYZ0w0cnRSc29ETjR5ZU8xaGlYZ04zNHcwaEc?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "AVGO · Earnings",
-   "src": "The Motley Fool",
-   "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.",
-   "resumo": "",
-   "prov": "Relevant to AVGO · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1QwbGI1WXZRVHd3Z1FlMzh4R2psNEhYT3RROXM2QnJiejNlaVBiSHltVTFqWkVRQ2k1dUI1cjg0eHFxU1VmVGxTN3lnQ0g0bzZZek1KVmJJTzBfajZPM2g3V2NZRE1rbjlUX3ZVYzNHX19hMWwyaV9XOV9zelpLOVdLc1VmWXpnZUtCSks2VnQzTjdIQjZWQkhQdHJ6T3RiWEsxajVhaGtoOWlMM3ZoTDZzVUxqTEI4MWpBQURxWFFtdw?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "Mashable SEA",
-   "title": "Jensen Huang reportedly admits to even more affairs as Nvidia stock keeps falling",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xMWGxzb2hqWlRjSnpMNE1Ld0xUVnRmRHNISk83Nlh1NGc0ZVZIVG8tTkJmbUFMNjU1WndBUlh1SjctaElubnRoZHA0d2YtNVpmRnRoZWhVYWxaVnRwUUszVEtldHdzMGJCZUYtWTM2bGNNbFhQTHZuMXZ3bm81VlVMMjc5SU56aDJwdkNIU210V2d1RFN4TkN2d0hrc0k2ZXpmSndZQmlLdFc1VEtoMFo1dHQ5dFdRN3ZZdWk2RXhPS0tu?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "Yahoo Finance",
-   "title": "Nvidia stock is down 42%: Can it stage a comeback?",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDFwLVRscVVHN0ZrSnBMbXZRYkJJcEM0NlM1XzJ5LS1lb1h6OGdaRG1IWDlWSEtia1ZybU9uNGQzVHhKZG1kYXk1eU0wMVUwbEc1VDN4dXlSbHVMRTdKTkhGbGhZN3pNT2JFeUVUZjVfMEYyd1hMWmxlc2YtbDNwVG1wSlZPMXpLbHhpUXN3NFB0Uno1cldnWDFR?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "The Guardian",
-   "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "US",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "Reuters",
-   "title": "Nvidia shifts some of Healthcare VP Powell's duties to Rory Kelleher, source says",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3NmVzdUeXVhUWtuVDNGUHJpcGx5R2VBR25JeUFsZVQ2MVNqX21LWGhPTkd4NGtGLWoyc2hMaHpzU1pvUW1kMld6dHpFcHZMQzZLcXN2UHBVWkRLSnZKUUlCVWx1R0p4NFpzRXB3U2NpWmV3WXUtYXE5RnV0R1NpNmVrNUtIb05LMDdYQ29Ib0VSTUVEZERtT1Z0X2lVVzJmX0h4VUtveTZPQUtUazFoM25Uck1uNVhfbWhR?oc=5",
-   "date": "16/12"
+   "prov": "Relevant to AMD.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0V5R1NVaHFMUTdlM3I0QVdGdHkyS0Y4X0pCTE9FQjczRlpnWjIzaTUxdExVMWtITklVQW5RV2RWbl96aTZ6N0w5VHJYZTBqRlhxeE5aTkp1U1ZadEhodVNlbXplUmJHWUQzdnIwS3Zfbl9YX0JmRm5oUXkxVmFUZHh6Ml9jUUhXTkV1VHh2cHpzUlgybjBCb3d6RnJzUFNmbkg4ZVpKRTEzNkl0THg2R1F6WG5vVFIw?oc=5",
+   "date": "17/12"
   },
   {
    "region": "US",
    "p": 5,
    "tag": "NVDA",
    "src": "MarketWatch",
-   "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+   "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
    "resumo": "",
    "prov": "Relevant to NVDA.",
-   "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-   "date": "16/12"
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "date": "17/12"
   },
   {
    "region": "US",
    "p": 5,
-   "tag": "PLTR · Earnings",
+   "tag": "MSFT",
+   "src": "Benzinga",
+   "title": "Beyond Nvidia: JPMorgan's 10 Technology Stock Picks for 2027 - Microsoft (NASDAQ:MSFT), Palantir Technolo",
+   "resumo": "",
+   "prov": "Relevant to MSFT.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkFENFJjbUZpdzNZb21wX2xJNWJ0U1UzZFh3bkVlbTdubWJNQl9XXzNUS0R1UUVqYnJNd3U5YVFxYjMyRmpiMHlmRE05MzhoSWkwUllmQkw0Zk1nSEh5Nkt4bUVwUFoyVmRMTjlqTWZfaG1hMlMxUEpZRlpwNVhVa0stWVVLSUhwRlBtbXI2ajI4Rzg0R3hGMWhJTjlta0xSaXBR?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "www.marketscreener.com",
+   "title": "Lutnick Says He Was Unaware of Trump's Nvidia Stock",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb28wSV9zblF1ZFlKeWI5dFdnbDJhQmxhNzFqWGZFdklyVnlibFRvN1BoUGVNNWtIYUh2ZGlhUFE5R2tOOTQwLWV4N3kteVBBemtYU1dHQ2tQZHZLV1BBMmwwdWEyRndkOE9pSlhCb0V0ODhfRlVkSmNVWWxRTlNURlYwQmFJaG9sV28zbWtlMkZmeTBXcWtCcC1DY3dsbUlLYl9hWHVXbw?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "MarketWatch",
+   "title": "Nvidia’s stock is on track for its biggest gain since the day of Jensen Huang’s return",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSm1HaW5GRVNtS25BckNKdG5zRk1xU1hwMzEtYlRlUjc1Qm9Bb2czTEI3WTFTWV9yY3lxQlNLbTA1UzluUURBa1BWTHJHS0Rzb084VXNUVHVHUWFsNDZjLTFPbG9XaTJQbU5lb081NFZuSmtVLTJON25TNWpwQWZCNl9jMkctSS04VDl2ODdFMjV4TGd5bElvY3pGTnVXUDdHcmNVSVRjSzBBdDRKRHVWdm55dlFLZXNtREZUNWtsU2xsUUQ1aHc?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "PLTR",
    "src": "AD HOC NEWS",
-   "title": "Palantir's Next Test Is Guidance, Not the Headlines",
+   "title": "Palantir stock: FAA plans sole-source Foundry agreement",
    "resumo": "",
-   "prov": "Relevant to PLTR · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3RWYVlaNWRmZDR5LThzem91QjZpbU0tYS04ZTNqdndHaHVZc2NUOVl5YnlBdEpiR1Y0OFBLcmhPa1FGb2pOaHBiZHg2RXlDMk1reVpRY3NpUFFDX3c1SnNoY3hsWG1wdE1YQVhjOFVHcHhRNVVHY1cyYTV1MFl6TlA4MUt0SGVXeG9PUWI0d0h0SllBaG9aSEFnTGR6RGRUOVJhMzdMdGhXYVktWlJFQTdzc2liTGxycjZPcEM1VQ?oc=5",
-   "date": "16/12"
+   "prov": "Relevant to PLTR.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzdhREJjdi1PU1lRektuSFJ4ZnNDT3ZyWjd0Mnp6MWFUMlE0QzFuMzJJaDhtRkpZZU1SMU4yMG00R3JWb25GQVFNWERueDNjNEJwSlZ3WTVmSk5wbEZjeWlWaGo1eW9UbXVqdDdzOWZiNnN3OHhvczJKRWlNZnlXUEltZGY4ZEN5LVlGM2hEQ2dTS29PUUM4N1VwakNqS1FLSFNpem9pa0xPNjFqNTJrYnpaOWFBYkta?oc=5",
+   "date": "17/12"
   },
   {
    "region": "US",
    "p": 5,
-   "tag": "AAPL · Earnings",
-   "src": "Yahoo Finance",
-   "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+   "tag": "GOOGL · Earnings",
+   "src": "TIKR.com",
+   "title": "Google’s TPU Beats Nvidia’s GB300 by Up to “3.24x the Tokens per Dollar,” per SemiAnalysis. Good News for Alphabet and Broadcom",
    "resumo": "",
-   "prov": "Relevant to AAPL · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
+   "prov": "Relevant to GOOGL · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTjgza1M1Z0JtZUdEM01JQ0hld2xwN2hfdlZFMFdfbm5UUktXRUVkMGt5LUpuNlRyc1hUdGtwVFdHSlJ6cENSdUxlOHpJb2k4YTZmMDJUWlVzMkIyWktEUmpLM3hlVDVPV1J0TWphYUF5VUVBeDdlc2wzZXlnUnY2T0thc2lrakZaN1Eyc3RNZFpvLUo4bFUwYWZBT2l0MGFtMTZPUE5udU9senNRQUNuZVNpN1RYVmhZb1Y1V21LZkphdjhycWJTTHJNSDI0VEI1cDQ4N001Q0REQnJsUTFNbVNEVjJPaFJadE05cEI1MlJ0NUhNeG1SUVB2QWFxRTZrWHBEb3ZXUGdiaGJfSW9BOG9neURWTGc?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "The Motley Fool",
+   "title": "Cathie Wood Hasn't Bought Nvidia Stock Since Nov. 9; When Will She Stop Selling?",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzZmdXFsMV8wN2ZDcmV6TU0teW5QRGlKQjRNYVZDZjBFRXIzUEVnRHRpVWk2aFVIZENfaDhmb00xd3k3clhrSXc3bkQ0VnYyR2syWEcxTUtlamcwZUZTZm1ROHZHRF82U283ZjZVRGF5aVBNZWUzVG0zTzdvMkl3YllWRkRmVzhGTkJIVW5VZUhfVHVoMFVRb0x0UEVBaXNNNFhXNUJFLWJPczRhb19xY2ZxSjNodUtVM1VuRg?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "PLTR",
+   "src": "TradingKey",
+   "title": "Palantir Technologies Inc Stock (PLTR) Moved Up by 4.01% on Dec 17: A Full Analysis",
+   "resumo": "",
+   "prov": "Relevant to PLTR.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXViSTJVVURHZkFrUGY2RzFMTC15OWpycGtieUF6YXp4Y052R3haendYWVZmUmNpdmJSeWw4ZVE5OTNmdFdNdnlLcU04NEdrTU4wWmJiOUVXTFkxcDdFWV9RYzRVenpfc0ZVQ0VOOXE0ZS1KV21vakRtZUMyNnotQV9MOVc2bWl6eWdR?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "AMD",
+   "src": "FXEmpire",
+   "title": "Nasdaq 100 and S&P500: Nvidia and AMD Gains Fuel Stock Market Rebound",
+   "resumo": "",
+   "prov": "Relevant to AMD.",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMW1qa3VIZU91blFQOWtyRFdUTHJoX1U5MWZFVjdqc1BkallEMVQ4R0hYVlhGWllZcDh3VTZxb3YtZVVvN0xfcTlGdXMyZ2U3WXJVdGY3OHBVdFZGTHB4RTN5Y2ZsTk4wak5kamhvVUJhZDBUeHFXWUlFV0ZMZ3VLYXBzU092ZDJUOEFncFRMMVFQaDhabERlaGNxbDhockpGeUdMX1hjQVNybkkwYlljc3lpSUE3ckRfVnRQTmJ6OVpaQm8yRzYzMVZkeUF6UEtHbE1wWVhXMGJ3Q3dsMEtGUkVRM0dXS0tUQWc?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "PLTR",
+   "src": "LiteFinance",
+   "title": "Palantir (PLTR) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond",
+   "resumo": "",
+   "prov": "Relevant to PLTR.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnVQa21OR1FpUHN2QWY4aWZ6dDRCUFZ4c0l4anNvV0dSMk1jUk1OWGFqRGREOXBRdkF6ZThHMTAyeF9NVmxUdkVuWS1BNEhIOGQ1UmV5bTREOU4tV1BFOXR6bFVKeFpiZkkwZ0NjSzRfWEs5MHVaVVQ2RWozb2w1azlTdWZrQQ?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "MU · ASML · Earnings",
+   "src": "Benzinga",
+   "title": "Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife's Edge",
+   "resumo": "",
+   "prov": "Relevant to MU · ASML · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3N4dDNTV3lETExFS0phaFQzcS1WRkFDbUVKZnMxbjJmZXlCdFNsVzB1Q2NrRHdlck1OdWd6eW83aV9TamVueHN6VzRONm9hbVZYeTliLTB0ckRROUV0YlBNNVRPcGFzM0FrOFI0bWpPSHBxZjhrNjMxX1AyTmt3ci1pcmdTQVhVTkxJcW1KU0wxVjI2azRxQTdDNXdpRUtXQl9qSnkxY3haeTMtcjFlRFZYN2RlaUk?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "US",
+   "p": 5,
+   "tag": "MU · ASML · Earnings",
+   "src": "Yahoo Finance",
+   "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
+   "resumo": "",
+   "prov": "Relevant to MU · ASML · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "Bloomberg",
+   "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2VTRThWemlTNVNSSmFqaldnR2lYSnRxTmNFemZLNm5kUVN5T1VoMXNXMk9faTZGYVBaMy1vcURIZWFIRXF4NHBPTHhCa1VqUEtBcjE0czdDUlFQdmY5bmxmcG1ZOFd2b0daUmlfWFU3YUx6NVlFX0ZrM0FZa0I5eDRCU2lqUzRKaE1UTWZpcWJYZVhDWGFQM1ZnbmRIaDJPcTA2ZmZ2U3hGMHNPa2dZTWVB?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "Reuters",
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "MU · ASML · Earnings",
+   "src": "Nasdaq",
+   "title": "European Shares Edge Higher As Tech Shares Rally Ahead Of Micron Earnings",
+   "resumo": "",
+   "prov": "Relevant to MU · ASML · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamxfaUVYMEhuUFRzUDhoZEo5MjlHSDNvTmVjaWNEeHgtbVFnaXNENTJpV3p6UlVGRE5Hc2xaN1g0Y3BnS1c3QWdqWU5vU0s2aS0wQ0o3ZjFLMjh1X1VkLWoxZElzZnJqalhpWGlpdlQ5QWhZWE1nMXpqR01ybmhxSVhJU3pyd0V2MzdXWHBzSjVMa2lGMEtGaXd2X2pTRGdw?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "Financial Times",
+   "title": "Can Nvidia remain the central bank of AI?",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWDg5Y2pCYTZ1TS1MbzgxLTV3Qm9oREd3UUJoendNV1lPeGowVFo2dUhBWGdmd1JVUE9qR0hxSEN4QjJ3cDBudVpickhINmVSWXFEdVdoTVAxNnpsQ09oSUpDMHBGSm9Ua18xWnN1ZC0?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "BigGo Finance",
+   "title": "Global Stocks Nearly Erase 2026 Gains: Nvidia Market Value Halved as Money Rotates to Markets With Lower AI Exposure",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RVVNPNHg5UTBtS2F5b3FtN3lJWG5wcXU1cWh3MFBTWWdvdE0ybHlHNFdqMm1mcWdzak5tcVI0M0dvSDNuT2NKSzRCZjJLSWhzSlFCWFBGNWhVM3VfOUM0T1dXemI3RzVFd0lFUTJJZDVfWjZPdEE?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "EU",
+   "p": 5,
+   "tag": "ASML · Earnings",
+   "src": "Yahoo Finance",
+   "title": "ASML HOLD DRN (ASML34Q.SA) Q2 FY2026 Pre Recorded earnings call transcript",
+   "resumo": "",
+   "prov": "Relevant to ASML · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0R6RkV6QlpOTmJVYlYwT0dBczhZMTZJNFV1Ym5sRVNRWGxOdWNNMnNJZE1XUS1zaHE1Qk1tNjN0ajhDTmllWnJEbnoxX1o1MDlya3pyTEU1a1puWFRFbHFBTzNNT1lkV09yQ1Rrek9oTEdPcnpNMWxRRVhGcUllNGE4VUp2Zk9MOGR5WWIwbHFYZ1pNQ3RxVmp6RGU?oc=5",
    "date": "16/12"
   },
   {
@@ -186,28 +252,6 @@
    "resumo": "",
    "prov": "Relevant to NVDA.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcURCUVFpSlppUVJqdXd4Sm1hSjM0cDRObjBtTlJSZDNMMER2SDFyNVdNUEp1bmpuLXVXZHVsZWt3NnhCSEpMY19seklCMkVqcTh3dllKMnhEclp3Nm05Z2JRSGV2UnpOUWltTlV3TndJTktVYW9IVHZMb1JKOHR5UWkwUUs?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "EU",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "AAstocks",
-   "title": "DJIA Futures Rebound 200Pts+; NVIDIA Up 1.7% Pre-Mkt; Europe Stocks Slip Broadly in Early Trade; Taiwan Stocks Close Up 764 Pts After Plunging 1,200PtsFinancial News",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUWpDd05JemJ2VnNhOUY4Tm92S21JRGVBc2dqUFpiX2RXWnhtcFBuSF9lRjJpVERCeDRUb0MxM3h3UGo1dWlBaDRiV3RHeFBpNXkyQ3FyOFgwTk4zLVN1bnpzTXl0T21xYkVraEs1Z0tnMS1PMkctUTVZSU51U2lvSzF6RmFPdw?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "EU",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "Bloomberg.com",
-   "title": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzJWVVpOU3dDYXpScmtzMzVoSENEdVJ3b1Z2VXZDUmk5Y1FHZG92TnFRSFN3UHl0bWpPaUtEWERtZWV0cjlXOThhU1FRMU1JbXpOWHc4aHNkRjJQbjA4SGtud2JUMEJmT09GeDBjaDJva2xCY2NPdzY4bFZPSTZGbVVUTXl1a19x?oc=5",
    "date": "16/12"
   },
   {
@@ -246,17 +290,6 @@
   {
    "region": "EU",
    "p": 5,
-   "tag": "NVDA",
-   "src": "Bloomberg.com",
-   "title": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
-   "date": "16/12"
-  },
-  {
-   "region": "EU",
-   "p": 5,
    "tag": "ASML · Earnings",
    "src": "AD HOC NEWS",
    "title": "ASML's Buy Case Rests on Pricing Power as UBS Slashes 2028 Earnings Forecast",
@@ -274,17 +307,6 @@
    "resumo": "",
    "prov": "Relevant to Earnings EU.",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzgzenZyLU1uSFpJQ0RWWGlZVmRiRU1QSTNSZ3pxQng0R1FwWk5nX01NYXUya0I2RDlOXy1KY25FVGtobUJtdnpFSHI3b2dfSGRGbDdPT1luanE2Y21Jb1RCeVFwcDZNX2NfRHJ4RFpfZkRXMXpRYXhQWEtMQnQ2d2VfcFJhOW5wcklCZzZHVUs3ZktHdXJlLXNZSWxuU05rd01ZYzVrWm41WlEzMkVhT1pLNzFPRjNJWlhoU1J3?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "EU",
-   "p": 5,
-   "tag": "Siemens · SAP",
-   "src": "Superpower Daily",
-   "title": "NVIDIA releases an open AI model for agents’ routine decisions",
-   "resumo": "",
-   "prov": "Relevant to Siemens · SAP.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEtOejF3dzZ2azYxc0hiUndfMldvamJwWGNvLWFRTUVaZUdMb1FpVGZOdVctM2RnUEt0OVhzSjBqd1VXRjZvUDNJYkFTQmlWN3ZtaWg2b1ByMHJmWGI0UGVPYXZweWUxREZpNnBNTGQ4Q0tLdW9nbEJuYnh5WjRXbkFVa3RZY2pVZ1NNdExBd1NwYUhBc0xIdng1UQ?oc=5",
    "date": "15/12"
   },
   {
@@ -310,36 +332,69 @@
    "date": "15/12"
   },
   {
-   "region": "EU",
+   "region": "ASIA",
    "p": 5,
-   "tag": "ASML · Earnings",
-   "src": "JournalArta",
-   "title": "TSMC Gets the Nod Over ASML for 2027 on 14.5x Forward Earnings",
+   "tag": "Earnings Asia",
+   "src": "Business Upturn",
+   "title": "Alibaba reportedly looks to reduce Samsung memory chip orders ahead of Micron earnings",
    "resumo": "",
-   "prov": "Relevant to ASML · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXZHJzU3RvRVlUcEtUOTdQT1B0NnA3bVVYV0RnQ3d6ZlZTM29nVmw0OXBJa0V4N2U4Skg1Tk9wWUs0RXRRQmJyU25vUlhBejUxNE1ZWXA3TndmWFl2WXU3NEpoWjNIc2N6Z1FPYlJ2NmVVSE90U2c?oc=5",
-   "date": "15/12"
+   "prov": "Relevant to Earnings Asia.",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPREFIRm1hcG56SlZla3lWVmFOSUdNQ0pReklWRDFDb0pRLXdBYnpRN25WWVI1MDlqeDZkT3laVFJjeXVnSWk0TnlNMl93Ty1sU0FjaXJOM1hXTVRuSmhjeTdfYUg1QmRmNkhNeTMyWkIwTXplRVExcmthcTRMLVpTWG9QUm9nTXhrR1BjMXExZzJnN2FtTVZmTVk1TVpnd19ha2paOFNiQ05PX2VPcW1DdGdIWlBPSnlVQW9hUWd6RHg3MGJsTDhpSTlLd1dUT0ph?oc=5",
+   "date": "17/12"
   },
   {
-   "region": "EU",
+   "region": "ASIA",
    "p": 5,
-   "tag": "ASML · Earnings",
-   "src": "Yahoo Finance",
-   "title": "ASML HOLD DRN (ASML34Q.SA) Q2 FY2025 Pre Recorded earnings call transcript",
+   "tag": "NVDA",
+   "src": "South China Morning Post",
+   "title": "China’s Hygon targets Nvidia’s software moat with new AI processor",
    "resumo": "",
-   "prov": "Relevant to ASML · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY1RwZHB0cjdRNGNRVmRlLVI1SENwMjEyWnU4d1RLUVlaY3BCZTVMR1NMV0gyMTdrYmFIdS1JRDYydlFDX21pUzZsSGhhVHA5enkxTEwyMDdRVWgybWNTRlVnRmkwZnVtR0c3MW9hZmxENGducnZzNUhiMHA2VUxpTzJOaEd2QkpWTmlZbEY5bUVHbk0wcHBOUHdsN2RfQQ?oc=5",
-   "date": "15/12"
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUVNemRQVG1meTZVR1BFRHRkWkZ0eldiSXU3REttck5XQWx4Z1AyeTQ5Qy0yRHQyaFF1T3BNRVZwVXRyWkw5cW1QQWdhdERrU3F0WUxzRkFxbUNlY18zOGc0RUZlazN6MXdoY0NnUXdfTEtxSlhtYWFoS0V1bjR4NTU1TDNGSW1oMlNjQVhSSV9US0ZrUGQ1SGRfU3Y3WDF4N0p4dnRYSlhlcGdZTXA4ZENpVV9uSEU0ZUhJWXJHR2tIWnA4bkdma2oyM3ZUNXJo0gHQAUFVX3lxTFB2NHBIQTYwSkp4akNNck9IdTFFSXBNZUc1d2lvTDQ0ekt2X0Fjam5Wa1B6bVU3UzVBYjJLZl9LRzlFei1zOUpVRWItcmEzY19GTmJsZ3VYYUE2UGpSbUdKUFNMYTJTTXhIT0xTekN5TE0tUE1DVFVpQVAyZlQ4amhJTHhVQ05URHp4dWtKVVpCLTE4dFBiMF84b3BKNkxTT016SVBQQW16QmQwRjdjSHFUM0xXWFIzVFc2SUtIUFJ4clpLNWZIaklMOVV4dmxjb3Y?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "Memoria · Earnings",
+   "src": "매일경제",
+   "title": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance",
+   "resumo": "",
+   "prov": "Relevant to Memoria · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iYk1lTWUtWEwyaU1CZTJ6S2k1TzN4NUhzNERnR3VSZmRsQkVhbjJydXdHejk4V1ZxQlNYRDBHSlNvbnBfN2ZVU1BMdlFtWU0?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "Memoria · Earnings",
+   "src": "TelecomLead",
+   "title": "Apple Overtakes Samsung as Global Smartphone Production Falls 19.9% in Q3 2026",
+   "resumo": "",
+   "prov": "Relevant to Memoria · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnp3TmhMRkd5cFlobzBEUlN4WmFxZFZhZExxSjg0bUhjZnZqdXdzODVWdlhKU2VVbE1jcnB6dUlmZE5oMmVYaVIzX2JnVVpVejFHTnd1SW9DV3hXNE1xX2wxbTRZMlY3Wm1mUmNOUlJ5YUZtSVNBVXBzUjZldVIySkdoMmw3MWV3QVFSX0xobEZzM1NlcWp0NWI5X19kSEd4dmhOeXdlNUpnQkdQOWpxTVBIaTRJSjYx0gHAAUFVX3lxTE4tNmhIOVZadHphemUzdGlzbG1Lc29EQU0zejNOWDlyZ1ZLdUtVWjlXa2dneW5kbHhsX2RVRHZ5ekdtZHBYT29wSGwzNnZuUkF4VXlfVkJONVVDUG5CRkRWQ2NLVUlaRjA1alhsUWZXOThJT1pRSFN0ampBTUx0R2FMTmJabWgwSVBkYUItX0N4Z19xdHVPTkRrbTUteUp4T1FIYXVKb0Utc2pDOENOMVJqc3BnVGE4VHEyWko4Xzc2MA?oc=5",
+   "date": "17/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "Memoria · Earnings",
+   "src": "bloomingbit",
+   "title": "Foreigners Sell $4.6 Billion of Samsung, SK Hynix in 9 Days Ahead of Micron Earnings",
+   "resumo": "",
+   "prov": "Relevant to Memoria · Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tcXBoVzJoekNaQndudTk0bHp1R0RJRGdjUV9jYzhORHh3cWVIUlhHR3JTU2JJNHNEQTNSeHpXeXlQc3dSUTR4SWFFcEgzM2tTdE5WeA?oc=5",
+   "date": "17/12"
   },
   {
    "region": "ASIA",
    "p": 5,
    "tag": "NVDA",
    "src": "Reuters",
-   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "title": "New York AG probes Nvidia board's knowledge of Huang affairs, source says",
    "resumo": "",
    "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUdabUtqMkh2d25Gam02X3oyX2pjaDhBdlNjYkhzM0JuenN6MHRRdXpwdkxUZ2E5alJkbkRzV2lxODNWYkcwOTgwN3lZNnhRRW1zUUFnYXgzaGdfY1k5ekxQaTVHNkRaOE9Mb3pIOEd3bmt5M1BvYVNQNU5TVzA4WU1EUlR0VTFyWkNNdm5PalY2cmpJbVhINElFODlEZE5Na3RJX3NDeHd5bnVRUjVqd0drdE5kYllTdGd5WDhBSm5jcmc?oc=5",
    "date": "16/12"
   },
   {
@@ -356,12 +411,34 @@
   {
    "region": "ASIA",
    "p": 5,
-   "tag": "Earnings Asia",
+   "tag": "TSM",
+   "src": "TIKR.com",
+   "title": "Opinion: Nvidia’s Numbers Face a “20 to 25% Cut.” In Other Words: It’s Not as Cheap as You Think",
+   "resumo": "",
+   "prov": "Relevant to TSM.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbUJfX19teXB0RVNsdDZTTE5NMVRwdnRGWE1Yd3YtYW52c0lhRHJYX2w2T0JpNGlscWNEQ21yR1I1ZHhVWF9BYTB2VGVUYnZERkNWbUkxMkp5QmctdkhMTGFNUDZGUVNNNEhnNjRLaXpHUUpMNkNrSE9saS1LUEF2MXphY0tCci1wWmh1QWg2QTNUdnoxMGdiNElGWV9ZdS05TnBmX0VnNmUxY2czcjgzOVRzZHFsQQ?oc=5",
+   "date": "16/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "TSM · Earnings",
    "src": "TIKR.com",
    "title": "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson",
    "resumo": "",
-   "prov": "Relevant to Earnings Asia.",
+   "prov": "Relevant to TSM · Earnings.",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGRzNkQ1RUNUckdrUW43cnFvWExSd2ZWa3gtbkR5SFFIWlBOT21BMVRiVXF3azZBNFhMMGhJS3ZKdkF5bzlsd1RfNjliWWh4bUV6dk9tbEVBME9EM200aXE5NEFDOWp3NWU2S0RvajN3OEpmWVltdmhBT3RJdV9xLWxhTkgxdzNrMXlGS3RzaWwtMGlBbTkzNlNISU5McmhGajhuOHlQb0NMMXR5Nl9kWjlBejU2SVAyX1hJalo1dTc2SzR3NmRsc3NoU0RqcWduMlNwdy1EdWRDSWc?oc=5",
+   "date": "16/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "NVDA",
+   "src": "The Japan Times",
+   "title": "Nvidia’s Huang admitted to sex with more foreign women, report says",
+   "resumo": "",
+   "prov": "Relevant to NVDA.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0E4VHQ5ZVUxVVFvNDlXSmlRTFpJdlNiUEdZWG9mTTNPdXIyY0JaQ1J0VUQ0ZHFsUlp3VjVBRkdDM1liQ3hDaEg5VDdFZ0ZWRlZZU3lCRFdSWXdveGQ0clhISHBFNElkNmJyTkJMWGVwT3hDX29oeTh1Ny03cFMwSVppcHVyT3RaTEVLc3h3?oc=5",
    "date": "16/12"
   },
   {
@@ -373,6 +450,17 @@
    "resumo": "",
    "prov": "Relevant to NVDA.",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVQ1TDhxQkVXWF9OeDk4Smc1YWhCaXN0aDNsSHVDZ051SnQxZElzSnVkQmljaGxZTk5jY3cwSngyN0cxb044V0ozODNYcGUxMC1sUDNfY1pUZzNvU3d5VmtkNTBEVENWQllSdWRBSWZfU3JUR1FSWmx4cnVSVlVYUGVUdE5TVEZ4NUtjU005Tm53b0JyZ3E0MWpZT0FTRTJZVHZiXzdxa3R6cGgtZEljS1dZYXo1WVhmeUJUbUlSelpWLWpI0gHEAUFVX3lxTE15NTRiZlF2QmtudFZGWW5iNVF1Q1dnaUFlTTBTNWxQZlVZdGhXUnBnWFdUVDJXdmsyUDNUczlkcmhVSGRKZ0MzOHRVeWRWS0JWTmxrNkVEa3drSzdhVTByS2E5Vk9PYUFSSktkc0dVWG01VzhCdmRXTFZzN0FxMGlGNWRlZFk0OXFEdVNlZGk1UzJia3NweWVOVHFJczJVQjJFSVdrY2hGTnJDQ25sbVdsQnJNRk00UEdqNHZPYTc1ZlplZm8?oc=5",
+   "date": "16/12"
+  },
+  {
+   "region": "ASIA",
+   "p": 5,
+   "tag": "Earnings Asia",
+   "src": "TradingView",
+   "title": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’",
+   "resumo": "",
+   "prov": "Relevant to Earnings Asia.",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY2hFSmtXZ29jbWdsd0pIc1pqSUh6LTJLb01fRXJLRFF1RG1iaE5FTnJqd0l3Wm5BVVJDdU9rOUxleVRLS1NEU29fcVY2VUpUbmxvanNkM1BMRzhUVlZzOWtGSWJpdGFwV1hBZmhPb012S1NPWUdoWjVFb1UtLWZ0TFVDeUdORXhfeU44eDBNOXlYZ0FRcG9wWC1CU2ZPZTRQVWk5WnVQbkxpMmFVaGtYeXlTSU5PM2x3OUg0MlZBVHVDSmNKSE1sWG1pRFJKNTNpcllMQmlLLW1qN3ZqOEJZU29YOUtkcC1fYkRZSmlWS0xGRHc?oc=5",
    "date": "16/12"
   },
   {
@@ -406,94 +494,6 @@
    "resumo": "",
    "prov": "Relevant to TSM.",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkhEY01GOGQzMEVTUHRWTWJBenVHSFZ3UG8xcjdINDk4LXAzd0ZJSUJJU2VNRW1QWC1ja3RQb3NwWGxrdXd6WkVqb1pmQ2M5UW1Xc0J6My1jSThoejNjbWIyZmtXcUVoTWVPYXViZGpla0k1ZVJmTktGTTNNVUFHbjZCOEFudVFVa1NMWlBzQ3l0ckxLWTNJSWpTNHlzak95UEt6MlUzMHRmdTJrUDJfNG5MTWZZZGYtOWk4YXhsRmZVcmNwNTRBcEdPUEViTXhIR0FTb3dKU1R4ZkV2SzhOQkM3NXBrOU0w?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "Memoria",
-   "src": "Chosunbiz",
-   "title": "Samsung and SK hynix face possible scrutiny as Nvidia tightens compliance",
-   "resumo": "",
-   "prov": "Relevant to Memoria.",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OOVZMR3hBVGZQSmVKUUc5ZXJaZGlvdXJtZE5NWDIySDlVNTdjQVNvbE9WREZ1YU81cTRSRXljSEtoTWtyZmhYZUpSVUNtczU0Y2VuQjlla0ZmMWR1UmdEXzB6ZGw1N0xfMEMwdVg1SnViampZSDJ3eDZ30gGOAUFVX3lxTE81YWRXSm0xY1o3ck5zSTROVkw3cHVXYUxiMEdfUi1WVXRqWC1KM01GbFR0R1NNdFA5Tm5GQ1lmb29KbUVqWVFXa2FOcHVKN2NlUnp3YV9Uazc5Y2J5RXk0RVhlNTd5WnpVZjI5bWVFMU0yaFJfUWpmYmY0WHNTNmtmLW5VaTJGdHdYVmpVaHc?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "TSM",
-   "src": "scanx.trade",
-   "title": "TSMC falls 6% as Nvidia CEO exit and AI debt concerns rattle investors",
-   "resumo": "",
-   "prov": "Relevant to TSM.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd29jYmdjVmdrcVhYMjBUNklnRk12Y2dhT2lkSm9sX1FFdXBmNUtISUFwbzZtV2dKakNjeDJDNUhCcnE3WUJqZ0k2UzdGSnJ4b3NnSUU1SFc1eHcwTXlqM2hBUnJCcndITVZta0Q3cHJoNURtbnNlMWo0TFdLNDVfUmY0U1YxN05aQmZYOTNGQnc0UlNMSDR5Q2wzZFJ6OXVDWXo5MDF5NEwyMTB1OW16cmRfcmJ4ZXMyNVRwYTMtWVNMQQ?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "TSM · Earnings",
-   "src": "24/7 Wall St.",
-   "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success",
-   "resumo": "",
-   "prov": "Relevant to TSM · Earnings.",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1NkRkZsN0g4MVpsbW1MMmkzZEtZNFRjdHllR05haUgyb1I3cDJGZFdHXzVWZzhBOWtORlh4Ry16ZGVNX24xZ253Qi1TeFgtUDF0XzFvN2h3QXZPOFpxMEFXak8weXJYYVRUMjZCRHJJc0lKRHdtaEpHRWtoLXNZYldvU1NGNWZtbEJPNjdfb1B3RXA1M080Snl4eXdEYWdEaEZnenVoTnkwMHBzeUNrODczMA?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "Earnings Asia",
-   "src": "StorageNewsletter",
-   "title": "Samsung Electronics: Fiscal 3Q26 Financial Results",
-   "resumo": "",
-   "prov": "Relevant to Earnings Asia.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0JHeFJNSDVIZW16RkV3ODNCMk9aNmVlek1HZUE1T3Z1Rm9USEUzaFY5TXZySE5CamJadjB3elVyZlJQZ2F3YVFyeER6V0NKOUxLc3g5S1lUekNYenRURk93WVBqZS1rLWRfczJjWWV6bVBId1pZUjI5Tm1KTFh0ZThNbGVWdkZVYlBmNl9PaktGZUQ1ZEtoTzZOOA?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "Memoria",
-   "src": "Tom's Hardware",
-   "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027 — second straight head start over SK hynix despite Nvidia's reported Rubin Ultra cuts",
-   "resumo": "",
-   "prov": "Relevant to Memoria.",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPR3VxSGhlUGI0T3pOSnpHN2VrMTZaTTRxNU1uczg1V3VxUE5LVFh6OHVITWlRVmp1NEFBUTdaR1JTempsMlhveTJ5cDB3cXh1akQyazZiX255VG41M3UzTEQtdzBYcTdFZ0NLTzYzZ3hPNmIyeFJlQ0czNDFnb0NyOGxoVzdRRlAzY19qOHN5ZUY2eWNGZ3N0bzF5NER5ZGMyZ3g4SDBPbW9Vdm1ibmhzZEp5ZTlna250YVdKa1VQU3dCS1FEWXVob1JRckktYS16a1ZRckJqUHlxNEEtdEdxdWxCQ19hSlJNRFZHZlJYWFZuQVV6UnJFSnlOd3h4WE5TY2NiUklLZWVFNVFKSTdlWHVrRlQ?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "PLTR",
-   "src": "South China Morning Post",
-   "title": "Xi mingles with Google, Palantir and OpenAI chiefs at Trump’s G20 banquet",
-   "resumo": "",
-   "prov": "Relevant to PLTR.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXhxdkZNUWZvWkVCTnNGRTlVNGZSQ1ZqZ0duRDZoSVJaQmtJQ1pPYlVkcGc4SGNmZHJXTlU3Z3J4MFpSckxHZzQ5OEsyS2VkdHN4YmUyS3NhVVZCaHdXOVk3Rm5fVU52VlJTQlZGSHU3S2ZuRll1U1RvaXpiTkdKQkllUElNTENJa3F4R2k2OS1KdDEweGUxZl9oakxEMkd6NFlJajhuNi1mc3NrTDBVRzVrZWJYWFVOQWNwd0t4a9IBvwFBVV95cUxOZ3BtbU5haWdkcVhzd1kxeGFNRWgtS1NjNnU4RUR5Yk02ZUs2NVdTLXpmbEotdUVqQ3p3SEJSb0FPVkJkSWFuVXdpN3pIUFRKVlJrZEdDWXZXOVdwcXc4UDVQZW85U0Q4NzBMcHlIUEhuYkR4UE9wd3NyTlhFbHFwSnhKLWM5NVluTnhoQXROd0l2YWRkSWFPNkpMNXhzOHpCMGEzdTdldnIySm1UbjFNUGhIcC1OdGEzZldEanVPUQ?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "NVDA",
-   "src": "South China Morning Post",
-   "title": "With new GPU, Hygon takes on Nvidia in China’s bid to overcome US curbs",
-   "resumo": "",
-   "prov": "Relevant to NVDA.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3VGSC1JeWtnSTB6R1pLSzNkSTMyT1Z1Q2NGTmpzV1VSU24zVWM5SFFyaF84eWRvNFZQajh0NERUNUFwVVlTXzA5TXkxOEpQSDNQVlpSSmw2X0cwTkZ4NERLcU5nQTRETDlYUDhDLW1aVm1wdEU1QVhFTG55MW1QSVI5UlFRUzBFV0dfanBkSzZFZ3NmWmdWT3h5TjhGR2EzY3ZSRF9kVU9BSXhUcG9NanZlODhTbjhqclY3T0F2MXRMdWh6eGM3LXV1dXRHVG_SAc8BQVVfeXFMT2RnY1lnOTg2Q0hubVZ0YlVRbGtXc0R0RVcxbWtCMlNJWjdldFpLOUhfV2RhYmNFTjg1YmZPV1BETm5naEtsU1NwRFNldXRuYmxfa0ZEVWV1aGJRYmRKSmpTbjkyWndodjN1OVVTZVJBV2s2NjRjclR0dVdqSHoxRVlwV3NIM1NONnk1RlJycFg3S194ajZaNE5sUUljd0FLN1UwWllXQVVxVFBjUUhrN0dqbzlEVWc5cl90MTVuWFFMV1dwN3d1allpTXFheDY4?oc=5",
-   "date": "15/12"
-  },
-  {
-   "region": "ASIA",
-   "p": 5,
-   "tag": "Earnings Asia",
-   "src": "Chosunbiz",
-   "title": "Samsung Electro-Mechanics to pay special bonus as AI demand boosts earnings",
-   "resumo": "",
-   "prov": "Relevant to Earnings Asia.",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2QWdmUVNJcnJsVjBHNzQxaktlSE1tYkEtNHMxQ2VJMkM3M0QtdXhOVFowVDQxWDZUeFZsZUo2LXdzWDFrcUY1T3hGd2JKblZDQ2VGT3ZRQUVFc3RDTUZuOXNCcURuVjVPYUp0OWlNNlhLLUVwQkRXaDJn0gGOAUFVX3lxTFB1MHAtSjcwZHluOGdzYVUwWVhXdHNyVTJhU0NoY2FXLVFQY3daRVQtTXdJQUlVamNOcTFCcG83Xy14ZGMyYnJNUld5ZlpnMnhYQVRUaThBbTZtUXRlY1hFRk9WTmJleU1mTXUtTnBOWUhMakNmMk1IdzMzMERXN092SGhHQXk0SWxiWWpIWEE?oc=5",
    "date": "15/12"
   }
  ],
