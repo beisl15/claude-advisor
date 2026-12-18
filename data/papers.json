@@ -1,93 +1,133 @@
 {
- "asof": "17/12/2026",
+ "asof": "18/12/2026",
  "items": [
   {
    "p": 5,
-   "tag": "AI",
+   "tag": "Semis",
    "src": "arXiv q-fin",
-   "title": "TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators",
-   "url": "https://arxiv.org/abs/2612.25491",
-   "date": "17/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Geopolitical Barriers to Globalization",
-   "url": "https://arxiv.org/abs/2509.12084",
-   "date": "17/12"
+   "title": "Data centres on the distribution grid underuse their connection capacity",
+   "url": "https://arxiv.org/abs/2612.28439",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "AI in Science: Early Insights",
-   "url": "https://arxiv.org/abs/2609.28504",
-   "date": "17/12"
+   "title": "Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models",
+   "url": "https://arxiv.org/abs/2612.28442",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+   "url": "https://arxiv.org/abs/2612.28838",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+   "url": "https://arxiv.org/abs/2612.28958",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "BR/EM",
+   "src": "arXiv q-fin",
+   "title": "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies",
+   "url": "https://arxiv.org/abs/2612.29189",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+   "url": "https://arxiv.org/abs/2612.29231",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment",
+   "url": "https://arxiv.org/abs/2612.27280",
+   "date": "18/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+   "url": "https://arxiv.org/abs/2612.27852",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-   "url": "https://arxiv.org/abs/2612.25399",
-   "date": "17/12"
+   "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+   "url": "https://arxiv.org/abs/2612.28106",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "FEAL: The First Exam for Agentic Laboratories",
-   "url": "https://arxiv.org/abs/2612.25628",
-   "date": "17/12"
+   "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
+   "url": "https://arxiv.org/abs/2612.28321",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
-   "url": "https://arxiv.org/abs/2612.26048",
-   "date": "17/12"
+   "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+   "url": "https://arxiv.org/abs/2612.28362",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
-   "url": "https://arxiv.org/abs/2612.26993",
-   "date": "17/12"
+   "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
+   "url": "https://arxiv.org/abs/2612.28760",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
-   "url": "https://arxiv.org/abs/2612.25240",
-   "date": "17/12"
+   "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+   "url": "https://arxiv.org/abs/2612.28889",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-   "url": "https://arxiv.org/abs/2612.25872",
-   "date": "17/12"
+   "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+   "url": "https://arxiv.org/abs/2612.29021",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization",
-   "url": "https://arxiv.org/abs/2612.25975",
-   "date": "17/12"
+   "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
+   "url": "https://arxiv.org/abs/2612.29100",
+   "date": "18/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-   "url": "https://arxiv.org/abs/2612.26190",
-   "date": "17/12"
+   "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+   "url": "https://arxiv.org/abs/2612.29121",
+   "date": "18/12"
   },
   {
    "p": 5,
@@ -99,42 +139,10 @@
   },
   {
    "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance",
-   "url": "https://arxiv.org/abs/2612.25190",
-   "date": "17/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Dynamic Valuation of Intangible Assets: A Hierarchical Data-Driven Framework for Patent Portfolio Valuation",
-   "url": "https://arxiv.org/abs/2612.25193",
-   "date": "17/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Field theory and intrinsic metric of the implied volatility surface",
-   "url": "https://arxiv.org/abs/2612.25552",
-   "date": "17/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Robust hedging of variance-budget claims with fixed-date variance options",
-   "url": "https://arxiv.org/abs/2612.26659",
-   "date": "17/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy",
-   "url": "https://arxiv.org/abs/2612.26674",
+   "tag": "Macro/Rates",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: The Main Monetary Policy Shock",
+   "url": "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm",
    "date": "17/12"
   },
   {
