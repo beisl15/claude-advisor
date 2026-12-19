@@ -1,134 +1,6 @@
 {
- "asof": "18/12/2026",
+ "asof": "19/12/2026",
  "items": [
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Data centres on the distribution grid underuse their connection capacity",
-   "url": "https://arxiv.org/abs/2612.28439",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models",
-   "url": "https://arxiv.org/abs/2612.28442",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
-   "url": "https://arxiv.org/abs/2612.28838",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
-   "url": "https://arxiv.org/abs/2612.28958",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "BR/EM",
-   "src": "arXiv q-fin",
-   "title": "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies",
-   "url": "https://arxiv.org/abs/2612.29189",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
-   "url": "https://arxiv.org/abs/2612.29231",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment",
-   "url": "https://arxiv.org/abs/2612.27280",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
-   "url": "https://arxiv.org/abs/2612.27852",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-   "url": "https://arxiv.org/abs/2612.28106",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
-   "url": "https://arxiv.org/abs/2612.28321",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
-   "url": "https://arxiv.org/abs/2612.28362",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
-   "url": "https://arxiv.org/abs/2612.28760",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
-   "url": "https://arxiv.org/abs/2612.28889",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
-   "url": "https://arxiv.org/abs/2612.29021",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
-   "url": "https://arxiv.org/abs/2612.29100",
-   "date": "18/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
-   "url": "https://arxiv.org/abs/2612.29121",
-   "date": "18/12"
-  },
   {
    "p": 5,
    "tag": "AI",
@@ -136,6 +8,38 @@
    "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
    "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
    "date": "12/11"
+  },
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "NBER",
+   "title": "The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs",
+   "url": "https://www.nber.org/papers/w36105#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
+   "url": "https://www.nber.org/papers/w36129#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
+   "url": "https://www.nber.org/papers/w36136#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+   "url": "https://www.nber.org/papers/w36146#fromrss",
+   "date": ""
   },
   {
    "p": 4,
@@ -192,6 +96,70 @@
    "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
    "url": "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
    "date": "23/11"
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
+   "url": "https://www.nber.org/papers/w36117#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "The What and How of Measuring Digital Platform Work -- by Anne Polivka",
+   "url": "https://www.nber.org/papers/w36120#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms -- by Juan Herreño",
+   "url": "https://www.nber.org/papers/w36122#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Cross-asset Risk Allocation of Dealer Banks -- by Falk Bräuning, Wenxin Du, Hillary Stein",
+   "url": "https://www.nber.org/papers/w36125#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+   "url": "https://www.nber.org/papers/w36126#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
+   "url": "https://www.nber.org/papers/w36132#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm -- by Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
+   "url": "https://www.nber.org/papers/w36137#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "The Labor Market Returns to College Grades -- by Kennedy Johnston, Jonathan Meer",
+   "url": "https://www.nber.org/papers/w36140#fromrss",
+   "date": ""
   }
  ]
 }
