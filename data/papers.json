@@ -1,6 +1,134 @@
 {
- "asof": "20/12/2026",
+ "asof": "21/12/2026",
  "items": [
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+   "url": "https://arxiv.org/abs/2612.29597",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+   "url": "https://arxiv.org/abs/2612.29680",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "arXiv q-fin",
+   "title": "How deadbands reprice imbalance prices in Nordic balancing markets",
+   "url": "https://arxiv.org/abs/2612.30838",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Inference beyond Model Classes: Actuarial Workflows under the EU AI Act",
+   "url": "https://arxiv.org/abs/2612.30956",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+   "url": "https://arxiv.org/abs/2612.31168",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+   "url": "https://arxiv.org/abs/2612.30728",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "A scalable architecture for learning economic world models",
+   "url": "https://arxiv.org/abs/2612.31123",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+   "url": "https://arxiv.org/abs/2612.31148",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "url": "https://arxiv.org/abs/2612.29821",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.30089",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+   "url": "https://arxiv.org/abs/2612.30989",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+   "url": "https://arxiv.org/abs/2612.31117",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "arXiv cs.AI",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "url": "https://arxiv.org/abs/2612.31265",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+   "url": "https://arxiv.org/abs/2612.24667",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+   "url": "https://arxiv.org/abs/2612.30153",
+   "date": "21/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
+   "url": "https://arxiv.org/abs/2612.30611",
+   "date": "21/12"
+  },
   {
    "p": 5,
    "tag": "AI",
@@ -11,34 +139,18 @@
   },
   {
    "p": 5,
-   "tag": "Semis",
+   "tag": "AI",
    "src": "NBER",
-   "title": "The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs",
-   "url": "https://www.nber.org/papers/w36105#fromrss",
+   "title": "Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier",
+   "url": "https://www.nber.org/papers/w36164#fromrss",
    "date": ""
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "NBER",
-   "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
-   "url": "https://www.nber.org/papers/w36129#fromrss",
-   "date": ""
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "NBER",
-   "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
-   "url": "https://www.nber.org/papers/w36136#fromrss",
-   "date": ""
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "NBER",
-   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
-   "url": "https://www.nber.org/papers/w36146#fromrss",
+   "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+   "url": "https://www.nber.org/papers/w36166#fromrss",
    "date": ""
   },
   {
@@ -74,6 +186,30 @@
    "date": "24/11"
   },
   {
+   "p": 4,
+   "tag": "Equities",
+   "src": "NBER",
+   "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network -- by Catherine Asher, Brian Jacob, Chihiro Tanigawa",
+   "url": "https://www.nber.org/papers/w36159#fromrss",
+   "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "NBER",
+   "title": "Dissecting Treasury Market Resilience -- by Kristy A. E. Jansen, Wenhao Li, Lukas Schmid",
+   "url": "https://www.nber.org/papers/w36161#fromrss",
+   "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "NBER",
+   "title": "Optimal (Un)Conventional Monetary Policy -- by Andrey Alexandrov, Markus K. Brunnermeier",
+   "url": "https://www.nber.org/papers/w36165#fromrss",
+   "date": ""
+  },
+  {
    "p": 3,
    "tag": "Banks/Fintech",
    "src": "Fed (FEDS)",
@@ -99,66 +235,10 @@
   },
   {
    "p": 3,
-   "tag": "Trade/Geo",
+   "tag": "Energy/Commod",
    "src": "NBER",
-   "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
-   "url": "https://www.nber.org/papers/w36117#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Productivity",
-   "src": "NBER",
-   "title": "The What and How of Measuring Digital Platform Work -- by Anne Polivka",
-   "url": "https://www.nber.org/papers/w36120#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "NBER",
-   "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms -- by Juan Herreño",
-   "url": "https://www.nber.org/papers/w36122#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "NBER",
-   "title": "Cross-asset Risk Allocation of Dealer Banks -- by Falk Bräuning, Wenxin Du, Hillary Stein",
-   "url": "https://www.nber.org/papers/w36125#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "NBER",
-   "title": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
-   "url": "https://www.nber.org/papers/w36126#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Productivity",
-   "src": "NBER",
-   "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
-   "url": "https://www.nber.org/papers/w36132#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Productivity",
-   "src": "NBER",
-   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm -- by Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
-   "url": "https://www.nber.org/papers/w36137#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Productivity",
-   "src": "NBER",
-   "title": "The Labor Market Returns to College Grades -- by Kennedy Johnston, Jonathan Meer",
-   "url": "https://www.nber.org/papers/w36140#fromrss",
+   "title": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
+   "url": "https://www.nber.org/papers/w36147#fromrss",
    "date": ""
   }
  ]
