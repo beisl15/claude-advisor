@@ -1,133 +1,133 @@
 {
- "asof": "21/12/2026",
+ "asof": "22/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
-   "url": "https://arxiv.org/abs/2612.29597",
-   "date": "21/12"
+   "title": "Measuring Intelligence in Markets: The Human Baseline Paradox",
+   "url": "https://arxiv.org/abs/2612.32430",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
-   "url": "https://arxiv.org/abs/2612.29680",
-   "date": "21/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "How deadbands reprice imbalance prices in Nordic balancing markets",
-   "url": "https://arxiv.org/abs/2612.30838",
-   "date": "21/12"
+   "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
+   "url": "https://arxiv.org/abs/2612.33717",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Inference beyond Model Classes: Actuarial Workflows under the EU AI Act",
-   "url": "https://arxiv.org/abs/2612.30956",
-   "date": "21/12"
+   "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
+   "url": "https://arxiv.org/abs/2612.32070",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
-   "url": "https://arxiv.org/abs/2612.31168",
-   "date": "21/12"
+   "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams",
+   "url": "https://arxiv.org/abs/2612.32963",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
-   "url": "https://arxiv.org/abs/2612.30728",
-   "date": "21/12"
+   "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+   "url": "https://arxiv.org/abs/2612.33965",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "A scalable architecture for learning economic world models",
-   "url": "https://arxiv.org/abs/2612.31123",
-   "date": "21/12"
+   "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+   "url": "https://arxiv.org/abs/2612.33978",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-   "url": "https://arxiv.org/abs/2612.31148",
-   "date": "21/12"
+   "title": "Deep Learning in the Sequence Space",
+   "url": "https://arxiv.org/abs/2509.13623",
+   "date": "22/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "From Exposure to Use: Who Takes Up AI at Work?",
+   "url": "https://arxiv.org/abs/2604.18849",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-   "url": "https://arxiv.org/abs/2612.29821",
-   "date": "21/12"
+   "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+   "url": "https://arxiv.org/abs/2612.31608",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.30089",
-   "date": "21/12"
+   "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+   "url": "https://arxiv.org/abs/2612.32021",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
-   "url": "https://arxiv.org/abs/2612.30989",
-   "date": "21/12"
+   "title": "A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms",
+   "url": "https://arxiv.org/abs/2612.32208",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
-   "url": "https://arxiv.org/abs/2612.31117",
-   "date": "21/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv cs.AI",
-   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-   "url": "https://arxiv.org/abs/2612.31265",
-   "date": "21/12"
+   "title": "M$^3$MoE: Multi-Level Routing Capacity Allocation for Extremely Sparse Multimodal MoE Inference",
+   "url": "https://arxiv.org/abs/2612.33424",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
-   "url": "https://arxiv.org/abs/2612.24667",
-   "date": "21/12"
+   "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
+   "url": "https://arxiv.org/abs/2612.33699",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
-   "url": "https://arxiv.org/abs/2612.30153",
-   "date": "21/12"
+   "title": "Could a large language model have reached the podium of the International Timetabling Competition 2021? Short answer: almost",
+   "url": "https://arxiv.org/abs/2612.33763",
+   "date": "22/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
-   "url": "https://arxiv.org/abs/2612.30611",
-   "date": "21/12"
+   "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+   "url": "https://arxiv.org/abs/2612.33857",
+   "date": "22/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "The Accidental AI Cartel: Toward Behavioral Foundations of LLM Collusion",
+   "url": "https://arxiv.org/abs/2612.34046",
+   "date": "22/12"
   },
   {
    "p": 5,
