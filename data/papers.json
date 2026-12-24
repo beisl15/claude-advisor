@@ -1,93 +1,133 @@
 {
- "asof": "23/12/2026",
+ "asof": "24/12/2026",
  "items": [
   {
    "p": 5,
-   "tag": "AI",
+   "tag": "BR/EM",
    "src": "arXiv q-fin",
-   "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
-   "url": "https://arxiv.org/abs/2612.37404",
-   "date": "23/12"
+   "title": "Zero-sum or free lunch? Framing the green transition in Brazil",
+   "url": "https://arxiv.org/abs/2612.38066",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "AI can effectively promote belief in conspiracies unless truth constrained",
-   "url": "https://arxiv.org/abs/2601.05050",
-   "date": "23/12"
+   "title": "Adversarial Hiring",
+   "url": "https://arxiv.org/abs/2612.38607",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Replications and specification range analyses with selectively blinded AI agents",
+   "url": "https://arxiv.org/abs/2612.38654",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Generative AI in diplomacy: Evidence from the United Nations",
+   "url": "https://arxiv.org/abs/2612.38665",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+   "url": "https://arxiv.org/abs/2612.39375",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "url": "https://arxiv.org/abs/2612.37911",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "UniFinEval: Towards Unified Evaluation of Financial Multimodal Models across Text, Images and Videos",
+   "url": "https://arxiv.org/abs/2601.22162",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+   "url": "https://arxiv.org/abs/2612.15240",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+   "url": "https://arxiv.org/abs/2612.38135",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+   "url": "https://arxiv.org/abs/2612.39179",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "Semis",
-   "src": "arXiv q-fin",
-   "title": "Beyond Pairwise Distance: Cognitive Traversal Distance as a Holistic Measure of Scientific Novelty",
-   "url": "https://arxiv.org/abs/2602.06607",
-   "date": "23/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.35728",
-   "date": "23/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Where AI Assurance Ends: Designing Forensic Readiness into AI Systems",
-   "url": "https://arxiv.org/abs/2612.35813",
-   "date": "23/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention",
-   "url": "https://arxiv.org/abs/2612.36056",
-   "date": "23/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
-   "url": "https://arxiv.org/abs/2612.36356",
-   "date": "23/12"
+   "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+   "url": "https://arxiv.org/abs/2612.39510",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "Semis",
    "src": "arXiv cs.AI",
-   "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning",
-   "url": "https://arxiv.org/abs/2612.36543",
-   "date": "23/12"
+   "title": "When Decodable Grid States Fail to Compose",
+   "url": "https://arxiv.org/abs/2612.37803",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics",
-   "url": "https://arxiv.org/abs/2612.36769",
-   "date": "23/12"
+   "title": "RevLLM: Training LLMs as Judges for Web-Scale Search Relevance",
+   "url": "https://arxiv.org/abs/2612.37843",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
-   "url": "https://arxiv.org/abs/2612.36904",
-   "date": "23/12"
+   "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+   "url": "https://arxiv.org/abs/2612.38216",
+   "date": "24/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "url": "https://arxiv.org/abs/2612.37602",
-   "date": "23/12"
+   "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done",
+   "url": "https://arxiv.org/abs/2612.38765",
+   "date": "24/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+   "url": "https://arxiv.org/abs/2612.38810",
+   "date": "24/12"
   },
   {
    "p": 5,
@@ -112,46 +152,6 @@
    "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
    "url": "https://www.nber.org/papers/w36166#fromrss",
    "date": ""
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
-   "url": "https://arxiv.org/abs/2612.36160",
-   "date": "23/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
-   "url": "https://arxiv.org/abs/2612.36323",
-   "date": "23/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
-   "url": "https://arxiv.org/abs/2612.37101",
-   "date": "23/12"
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "arXiv q-fin",
-   "title": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
-   "url": "https://arxiv.org/abs/2612.37441",
-   "date": "23/12"
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "arXiv q-fin",
-   "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
-   "url": "https://arxiv.org/abs/2612.37585",
-   "date": "23/12"
   },
   {
    "p": 4,
