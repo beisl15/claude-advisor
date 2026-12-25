@@ -1,7 +1,7 @@
 {
  "asml": {
   "bytes": 44757,
-  "dur_s": 1.0,
+  "dur_s": 2.0,
   "erro": "!! ASML: nenhuma receita extraida — nada gravado",
   "fontes": null,
   "label": "Serie longa ASML (RI)",
@@ -10,46 +10,46 @@
   "n": null,
   "source": "asml",
   "status": "fail",
-  "ts": "2026-12-24T16:16:25+00:00"
+  "ts": "2026-12-25T16:24:36+00:00"
  },
  "estimates": {
-  "bytes": 57297,
+  "bytes": 57298,
   "dur_s": 47.0,
   "erro": "",
   "fontes": null,
   "label": "Consenso NTM",
-  "last_ok": "2026-12-24T16:17:40+00:00",
+  "last_ok": "2026-12-25T16:25:53+00:00",
   "max_age_h": 36,
   "n": 29,
   "source": "estimates",
   "status": "ok",
-  "ts": "2026-12-24T16:17:40+00:00"
+  "ts": "2026-12-25T16:25:53+00:00"
  },
  "insiders": {
-  "bytes": 68520,
-  "dur_s": 52.0,
+  "bytes": 65759,
+  "dur_s": 55.0,
   "erro": "",
   "fontes": null,
   "label": "Insider (SEC Form 4)",
-  "last_ok": "2026-12-24T16:23:08+00:00",
+  "last_ok": "2026-12-25T16:30:39+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "insiders",
   "status": "ok",
-  "ts": "2026-12-24T16:23:08+00:00"
+  "ts": "2026-12-25T16:30:39+00:00"
  },
  "intl": {
   "bytes": 44757,
-  "dur_s": 3.0,
+  "dur_s": 2.0,
   "erro": "",
   "fontes": null,
   "label": "Fundamentos internacionais (Yahoo)",
-  "last_ok": "2026-12-24T16:16:24+00:00",
+  "last_ok": "2026-12-25T16:24:34+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "intl",
   "status": "ok",
-  "ts": "2026-12-24T16:16:24+00:00"
+  "ts": "2026-12-25T16:24:34+00:00"
  },
  "letters": {
   "bytes": 13407,
@@ -57,65 +57,65 @@
   "erro": "",
   "fontes": null,
   "label": "Cartas de gestoras",
-  "last_ok": "2026-12-24T16:22:16+00:00",
+  "last_ok": "2026-12-25T16:29:43+00:00",
   "max_age_h": 96,
   "n": null,
   "source": "letters",
   "status": "ok",
-  "ts": "2026-12-24T16:22:16+00:00"
+  "ts": "2026-12-25T16:29:43+00:00"
  },
  "news": {
-  "bytes": 24667,
-  "dur_s": 224.0,
+  "bytes": 24730,
+  "dur_s": 177.0,
   "erro": "",
   "fontes": {
    "ASIA": 15,
    "EU": 15,
    "US": 15,
-   "_erro": 2,
+   "_erro": 1,
    "_fontes": 59,
    "_vazias": 0
   },
   "label": "Noticias US/EU/ASIA",
-  "last_ok": "2026-12-24T16:21:26+00:00",
+  "last_ok": "2026-12-25T16:28:53+00:00",
   "max_age_h": 36,
   "n": 45,
   "source": "news",
   "status": "ok",
-  "ts": "2026-12-24T16:21:26+00:00"
+  "ts": "2026-12-25T16:28:53+00:00"
  },
  "papers": {
-  "bytes": 7432,
-  "dur_s": 11.0,
+  "bytes": 7574,
+  "dur_s": 10.0,
   "erro": "",
   "fontes": {
    "BIS": 0,
    "Fed (FEDS)": 8,
    "IMF": -1,
    "NBER": 10,
-   "arXiv cs.AI": 15,
-   "arXiv q-fin": 15
+   "arXiv cs.AI": 18,
+   "arXiv q-fin": 17
   },
   "label": "Papers de research",
-  "last_ok": "2026-12-24T16:21:37+00:00",
+  "last_ok": "2026-12-25T16:29:03+00:00",
   "max_age_h": 36,
   "n": 30,
   "source": "papers",
   "status": "ok",
-  "ts": "2026-12-24T16:21:37+00:00"
+  "ts": "2026-12-25T16:29:03+00:00"
  },
  "prices": {
-  "bytes": 744357,
-  "dur_s": 3.0,
+  "bytes": 744931,
+  "dur_s": 5.0,
   "erro": "",
   "fontes": null,
   "label": "Cotacoes + historico (Yahoo)",
-  "last_ok": "2026-12-24T16:16:53+00:00",
+  "last_ok": "2026-12-25T16:25:06+00:00",
   "max_age_h": 36,
   "n": 29,
   "source": "prices",
   "status": "ok",
-  "ts": "2026-12-24T16:16:53+00:00"
+  "ts": "2026-12-25T16:25:06+00:00"
  },
  "sa": {
   "bytes": 54290,
@@ -123,37 +123,37 @@
   "erro": "",
   "fontes": null,
   "label": "Serie longa TSM/RACE/ABI/ROXO",
-  "last_ok": "2026-12-24T16:16:50+00:00",
+  "last_ok": "2026-12-25T16:25:01+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "sa",
   "status": "ok",
-  "ts": "2026-12-24T16:16:50+00:00"
+  "ts": "2026-12-25T16:25:01+00:00"
  },
  "transcripts": {
   "bytes": 3353,
-  "dur_s": 2.0,
+  "dur_s": 3.0,
   "erro": "",
   "fontes": null,
   "label": "Releases oficiais (SEC 8-K)",
-  "last_ok": "2026-12-24T16:17:42+00:00",
+  "last_ok": "2026-12-25T16:25:56+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "transcripts",
   "status": "ok",
-  "ts": "2026-12-24T16:17:42+00:00"
+  "ts": "2026-12-25T16:25:56+00:00"
  },
  "us": {
   "bytes": 44757,
-  "dur_s": 184.0,
+  "dur_s": 177.0,
   "erro": "",
   "fontes": null,
   "label": "Fundamentos US (SEC)",
-  "last_ok": "2026-12-24T16:16:21+00:00",
+  "last_ok": "2026-12-25T16:24:32+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "us",
   "status": "ok",
-  "ts": "2026-12-24T16:16:21+00:00"
+  "ts": "2026-12-25T16:24:32+00:00"
  }
 }

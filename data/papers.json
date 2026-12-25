@@ -1,133 +1,109 @@
 {
- "asof": "24/12/2026",
+ "asof": "25/12/2026",
  "items": [
   {
    "p": 5,
-   "tag": "BR/EM",
-   "src": "arXiv q-fin",
-   "title": "Zero-sum or free lunch? Framing the green transition in Brazil",
-   "url": "https://arxiv.org/abs/2612.38066",
-   "date": "24/12"
-  },
-  {
-   "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Adversarial Hiring",
-   "url": "https://arxiv.org/abs/2612.38607",
-   "date": "24/12"
+   "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models",
+   "url": "https://arxiv.org/abs/2612.39990",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Replications and specification range analyses with selectively blinded AI agents",
-   "url": "https://arxiv.org/abs/2612.38654",
-   "date": "24/12"
+   "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea",
+   "url": "https://arxiv.org/abs/2612.40114",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Generative AI in diplomacy: Evidence from the United Nations",
-   "url": "https://arxiv.org/abs/2612.38665",
-   "date": "24/12"
+   "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+   "url": "https://arxiv.org/abs/2612.40417",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
-   "url": "https://arxiv.org/abs/2612.39375",
-   "date": "24/12"
+   "title": "How Well Do LLMs Perform in Peer Review? Evidence from Accounting and Finance",
+   "url": "https://arxiv.org/abs/2610.18435",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-   "url": "https://arxiv.org/abs/2612.37911",
-   "date": "24/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "UniFinEval: Towards Unified Evaluation of Financial Multimodal Models across Text, Images and Videos",
-   "url": "https://arxiv.org/abs/2601.22162",
-   "date": "24/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
-   "url": "https://arxiv.org/abs/2612.15240",
-   "date": "24/12"
+   "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
+   "url": "https://arxiv.org/abs/2612.31168",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
-   "url": "https://arxiv.org/abs/2612.38135",
-   "date": "24/12"
+   "title": "Agentic AI in Project Management",
+   "url": "https://arxiv.org/abs/2612.40131",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
-   "url": "https://arxiv.org/abs/2612.39179",
-   "date": "24/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv cs.AI",
-   "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
-   "url": "https://arxiv.org/abs/2612.39510",
-   "date": "24/12"
-  },
-  {
-   "p": 5,
-   "tag": "Semis",
-   "src": "arXiv cs.AI",
-   "title": "When Decodable Grid States Fail to Compose",
-   "url": "https://arxiv.org/abs/2612.37803",
-   "date": "24/12"
+   "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+   "url": "https://arxiv.org/abs/2612.40769",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "RevLLM: Training LLMs as Judges for Web-Scale Search Relevance",
-   "url": "https://arxiv.org/abs/2612.37843",
-   "date": "24/12"
+   "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+   "url": "https://arxiv.org/abs/2612.40806",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
-   "url": "https://arxiv.org/abs/2612.38216",
-   "date": "24/12"
+   "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.40874",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done",
-   "url": "https://arxiv.org/abs/2612.38765",
-   "date": "24/12"
+   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+   "url": "https://arxiv.org/abs/2612.41276",
+   "date": "25/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
-   "url": "https://arxiv.org/abs/2612.38810",
-   "date": "24/12"
+   "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+   "url": "https://arxiv.org/abs/2612.40017",
+   "date": "25/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+   "url": "https://arxiv.org/abs/2612.40022",
+   "date": "25/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "url": "https://arxiv.org/abs/2612.40097",
+   "date": "25/12"
   },
   {
    "p": 5,
@@ -152,6 +128,30 @@
    "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
    "url": "https://www.nber.org/papers/w36166#fromrss",
    "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Predicting ESG scores from economic factors: A cross-market analysis",
+   "url": "https://arxiv.org/abs/2612.39833",
+   "date": "25/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+   "url": "https://arxiv.org/abs/2612.40219",
+   "date": "25/12"
+  },
+  {
+   "p": 4,
+   "tag": "Macro/Rates",
+   "src": "arXiv q-fin",
+   "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+   "url": "https://arxiv.org/abs/2612.40368",
+   "date": "25/12"
   },
   {
    "p": 4,
