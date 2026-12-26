@@ -1,110 +1,6 @@
 {
- "asof": "25/12/2026",
+ "asof": "26/12/2026",
  "items": [
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models",
-   "url": "https://arxiv.org/abs/2612.39990",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea",
-   "url": "https://arxiv.org/abs/2612.40114",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
-   "url": "https://arxiv.org/abs/2612.40417",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "How Well Do LLMs Perform in Peer Review? Evidence from Accounting and Finance",
-   "url": "https://arxiv.org/abs/2610.18435",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
-   "url": "https://arxiv.org/abs/2612.31168",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Agentic AI in Project Management",
-   "url": "https://arxiv.org/abs/2612.40131",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
-   "url": "https://arxiv.org/abs/2612.40769",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
-   "url": "https://arxiv.org/abs/2612.40806",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
-   "url": "https://arxiv.org/abs/2612.40874",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-   "url": "https://arxiv.org/abs/2612.41276",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
-   "url": "https://arxiv.org/abs/2612.40017",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
-   "url": "https://arxiv.org/abs/2612.40022",
-   "date": "25/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv cs.AI",
-   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "url": "https://arxiv.org/abs/2612.40097",
-   "date": "25/12"
-  },
   {
    "p": 5,
    "tag": "AI",
@@ -128,30 +24,6 @@
    "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
    "url": "https://www.nber.org/papers/w36166#fromrss",
    "date": ""
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Predicting ESG scores from economic factors: A cross-market analysis",
-   "url": "https://arxiv.org/abs/2612.39833",
-   "date": "25/12"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
-   "url": "https://arxiv.org/abs/2612.40219",
-   "date": "25/12"
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "arXiv q-fin",
-   "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
-   "url": "https://arxiv.org/abs/2612.40368",
-   "date": "25/12"
   },
   {
    "p": 4,
@@ -239,6 +111,38 @@
    "src": "NBER",
    "title": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
    "url": "https://www.nber.org/papers/w36147#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Productivity",
+   "src": "NBER",
+   "title": "Conduct in U.S. Labor Markets -- by Michael Rubens, Bradley Setzler, Chen Yeh",
+   "url": "https://www.nber.org/papers/w36153#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian",
+   "url": "https://www.nber.org/papers/w36157#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Regulatory Capability and FinTech Innovation -- by Murillo Campello, Lin William Cong, Diemo Dietrich",
+   "url": "https://www.nber.org/papers/w36162#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages -- by Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu",
+   "url": "https://www.nber.org/papers/w36163#fromrss",
    "date": ""
   }
  ]
