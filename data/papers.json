@@ -1,28 +1,44 @@
 {
- "asof": "27/12/2026",
+ "asof": "28/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
-   "src": "Fed (FEDS)",
-   "title": "FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence",
-   "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
-   "date": "12/11"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
    "src": "NBER",
-   "title": "Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier",
-   "url": "https://www.nber.org/papers/w36164#fromrss",
+   "title": "The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+   "url": "https://www.nber.org/papers/w36170#fromrss",
    "date": ""
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "NBER",
-   "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
-   "url": "https://www.nber.org/papers/w36166#fromrss",
+   "title": "When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans",
+   "url": "https://www.nber.org/papers/w36172#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong",
+   "url": "https://www.nber.org/papers/w36180#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+   "url": "https://www.nber.org/papers/w36184#fromrss",
+   "date": ""
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "NBER",
+   "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+   "url": "https://www.nber.org/papers/w36195#fromrss",
    "date": ""
   },
   {
@@ -61,24 +77,16 @@
    "p": 4,
    "tag": "Equities",
    "src": "NBER",
-   "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network -- by Catherine Asher, Brian Jacob, Chihiro Tanigawa",
-   "url": "https://www.nber.org/papers/w36159#fromrss",
+   "title": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice -- by Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber",
+   "url": "https://www.nber.org/papers/w36176#fromrss",
    "date": ""
   },
   {
    "p": 4,
    "tag": "Macro/Rates",
    "src": "NBER",
-   "title": "Dissecting Treasury Market Resilience -- by Kristy A. E. Jansen, Wenhao Li, Lukas Schmid",
-   "url": "https://www.nber.org/papers/w36161#fromrss",
-   "date": ""
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "NBER",
-   "title": "Optimal (Un)Conventional Monetary Policy -- by Andrey Alexandrov, Markus K. Brunnermeier",
-   "url": "https://www.nber.org/papers/w36165#fromrss",
+   "title": "Designing Electric Vehicle Subsidies for Equity and Efficiency -- by Hunt Allcott, Levi Kiefer, Hyuk-Soo Kwon, Tess Snyder",
+   "url": "https://www.nber.org/papers/w36209#fromrss",
    "date": ""
   },
   {
@@ -107,43 +115,51 @@
   },
   {
    "p": 3,
-   "tag": "Energy/Commod",
+   "tag": "Trade/Geo",
    "src": "NBER",
-   "title": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
-   "url": "https://www.nber.org/papers/w36147#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Productivity",
-   "src": "NBER",
-   "title": "Conduct in U.S. Labor Markets -- by Michael Rubens, Bradley Setzler, Chen Yeh",
-   "url": "https://www.nber.org/papers/w36153#fromrss",
+   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska",
+   "url": "https://www.nber.org/papers/w36182#fromrss",
    "date": ""
   },
   {
    "p": 3,
    "tag": "Banks/Fintech",
    "src": "NBER",
-   "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian",
-   "url": "https://www.nber.org/papers/w36157#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "NBER",
-   "title": "Regulatory Capability and FinTech Innovation -- by Murillo Campello, Lin William Cong, Diemo Dietrich",
-   "url": "https://www.nber.org/papers/w36162#fromrss",
+   "title": "Financial Liberalizations, Booms, and Crashes -- by Maximilian Grimm, Moritz Schularick, Emil Verner",
+   "url": "https://www.nber.org/papers/w36187#fromrss",
    "date": ""
   },
   {
    "p": 3,
    "tag": "Trade/Geo",
    "src": "NBER",
-   "title": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages -- by Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu",
-   "url": "https://www.nber.org/papers/w36163#fromrss",
+   "title": "Multinational Production and Trade Policy -- by Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
+   "url": "https://www.nber.org/papers/w36190#fromrss",
    "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes -- by James R. Markusen",
+   "url": "https://www.nber.org/papers/w36191#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Justifying Policies with Models: The Role of Fit -- by Chad W. Kendall, Pascal Nieder, Jakob Weber",
+   "url": "https://www.nber.org/papers/w36197#fromrss",
+   "date": ""
+  },
+  {
+   "p": 2,
+   "tag": "Macro",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
+   "url": "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm",
+   "date": "28/12"
   }
  ]
 }
