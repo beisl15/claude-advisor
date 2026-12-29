@@ -1,6 +1,134 @@
 {
- "asof": "28/12/2026",
+ "asof": "29/12/2026",
  "items": [
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "A Survey of AI Agents in Financial Fraud Detection",
+   "url": "https://arxiv.org/abs/2612.42523",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews",
+   "url": "https://arxiv.org/abs/2612.42986",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation",
+   "url": "https://arxiv.org/abs/2612.44049",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+   "url": "https://arxiv.org/abs/2612.43316",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+   "url": "https://arxiv.org/abs/2612.44333",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
+   "url": "https://arxiv.org/abs/2612.44627",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Which Components of Price Impact Do AI Traders Internalize? A Composition Test",
+   "url": "https://arxiv.org/abs/2612.19340",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv q-fin",
+   "title": "Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications",
+   "url": "https://arxiv.org/abs/2504.13629",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+   "url": "https://arxiv.org/abs/2612.41563",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "BR/EM",
+   "src": "arXiv cs.AI",
+   "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+   "url": "https://arxiv.org/abs/2612.41673",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+   "url": "https://arxiv.org/abs/2612.41954",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Lookup Is Not All You Need",
+   "url": "https://arxiv.org/abs/2612.42224",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "url": "https://arxiv.org/abs/2612.42483",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+   "url": "https://arxiv.org/abs/2612.42621",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance",
+   "url": "https://arxiv.org/abs/2612.43320",
+   "date": "29/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+   "url": "https://arxiv.org/abs/2612.43759",
+   "date": "29/12"
+  },
   {
    "p": 5,
    "tag": "AI",
@@ -91,6 +219,14 @@
   },
   {
    "p": 3,
+   "tag": "Productivity",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: Entrepreneurial Risk-Taking, Young Firm Dynamics, and Aggregate Implications",
+   "url": "https://www.federalreserve.gov/econres/feds/entrepreneurial-risk-taking-young-firm-dynamics-and-aggregate-implications.htm",
+   "date": "29/12"
+  },
+  {
+   "p": 3,
    "tag": "Banks/Fintech",
    "src": "Fed (FEDS)",
    "title": "FEDS Paper: The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability",
@@ -104,62 +240,6 @@
    "title": "FEDS Paper: The Welfare Effects of Bank Liquidity and Capital Requirements(Revised)",
    "url": "https://www.federalreserve.gov/econres/feds/the-welfare-effects-of-bank-liquidity-and-capital-requirements.htm",
    "date": "23/11"
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "Fed (FEDS)",
-   "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
-   "url": "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
-   "date": "23/11"
-  },
-  {
-   "p": 3,
-   "tag": "Trade/Geo",
-   "src": "NBER",
-   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska",
-   "url": "https://www.nber.org/papers/w36182#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Banks/Fintech",
-   "src": "NBER",
-   "title": "Financial Liberalizations, Booms, and Crashes -- by Maximilian Grimm, Moritz Schularick, Emil Verner",
-   "url": "https://www.nber.org/papers/w36187#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Trade/Geo",
-   "src": "NBER",
-   "title": "Multinational Production and Trade Policy -- by Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
-   "url": "https://www.nber.org/papers/w36190#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Trade/Geo",
-   "src": "NBER",
-   "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes -- by James R. Markusen",
-   "url": "https://www.nber.org/papers/w36191#fromrss",
-   "date": ""
-  },
-  {
-   "p": 3,
-   "tag": "Trade/Geo",
-   "src": "NBER",
-   "title": "Justifying Policies with Models: The Role of Fit -- by Chad W. Kendall, Pascal Nieder, Jakob Weber",
-   "url": "https://www.nber.org/papers/w36197#fromrss",
-   "date": ""
-  },
-  {
-   "p": 2,
-   "tag": "Macro",
-   "src": "Fed (FEDS)",
-   "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
-   "url": "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm",
-   "date": "28/12"
   }
  ]
 }
