@@ -10,33 +10,33 @@
   "n": null,
   "source": "asml",
   "status": "fail",
-  "ts": "2026-12-29T17:03:40+00:00"
+  "ts": "2026-12-30T18:44:27+00:00"
  },
  "estimates": {
-  "bytes": 57303,
-  "dur_s": 50.0,
+  "bytes": 57299,
+  "dur_s": 47.0,
   "erro": "",
   "fontes": null,
   "label": "Consenso NTM",
-  "last_ok": "2026-12-29T17:05:01+00:00",
+  "last_ok": "2026-12-30T18:45:41+00:00",
   "max_age_h": 36,
   "n": 29,
   "source": "estimates",
   "status": "ok",
-  "ts": "2026-12-29T17:05:01+00:00"
+  "ts": "2026-12-30T18:45:41+00:00"
  },
  "insiders": {
   "bytes": 65595,
-  "dur_s": 69.0,
+  "dur_s": 61.0,
   "erro": "",
   "fontes": null,
   "label": "Insider (SEC Form 4)",
-  "last_ok": "2026-12-29T17:11:38+00:00",
+  "last_ok": "2026-12-30T18:51:51+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "insiders",
   "status": "ok",
-  "ts": "2026-12-29T17:11:38+00:00"
+  "ts": "2026-12-30T18:51:51+00:00"
  },
  "intl": {
   "bytes": 44757,
@@ -44,29 +44,29 @@
   "erro": "",
   "fontes": null,
   "label": "Fundamentos internacionais (Yahoo)",
-  "last_ok": "2026-12-29T17:03:38+00:00",
+  "last_ok": "2026-12-30T18:44:25+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "intl",
   "status": "ok",
-  "ts": "2026-12-29T17:03:38+00:00"
+  "ts": "2026-12-30T18:44:25+00:00"
  },
  "letters": {
   "bytes": 13407,
-  "dur_s": 40.0,
+  "dur_s": 39.0,
   "erro": "",
   "fontes": null,
   "label": "Cartas de gestoras",
-  "last_ok": "2026-12-29T17:10:29+00:00",
+  "last_ok": "2026-12-30T18:50:50+00:00",
   "max_age_h": 96,
   "n": null,
   "source": "letters",
   "status": "ok",
-  "ts": "2026-12-29T17:10:29+00:00"
+  "ts": "2026-12-30T18:50:50+00:00"
  },
  "news": {
-  "bytes": 24296,
-  "dur_s": 272.0,
+  "bytes": 25450,
+  "dur_s": 250.0,
   "erro": "",
   "fontes": {
    "ASIA": 15,
@@ -77,83 +77,83 @@
    "_vazias": 0
   },
   "label": "Noticias US/EU/ASIA",
-  "last_ok": "2026-12-29T17:09:37+00:00",
+  "last_ok": "2026-12-30T18:49:58+00:00",
   "max_age_h": 36,
   "n": 45,
   "source": "news",
   "status": "ok",
-  "ts": "2026-12-29T17:09:37+00:00"
+  "ts": "2026-12-30T18:49:58+00:00"
  },
  "papers": {
-  "bytes": 7544,
-  "dur_s": 12.0,
+  "bytes": 7637,
+  "dur_s": 13.0,
   "erro": "",
   "fontes": {
    "BIS": 0,
    "Fed (FEDS)": 9,
    "IMF": -1,
    "NBER": 19,
-   "arXiv cs.AI": 41,
-   "arXiv q-fin": 27
+   "arXiv cs.AI": 17,
+   "arXiv q-fin": 14
   },
   "label": "Papers de research",
-  "last_ok": "2026-12-29T17:09:49+00:00",
+  "last_ok": "2026-12-30T18:50:11+00:00",
   "max_age_h": 36,
   "n": 30,
   "source": "papers",
   "status": "ok",
-  "ts": "2026-12-29T17:09:49+00:00"
+  "ts": "2026-12-30T18:50:11+00:00"
  },
  "prices": {
-  "bytes": 747242,
-  "dur_s": 5.0,
+  "bytes": 747823,
+  "dur_s": 2.0,
   "erro": "",
   "fontes": null,
   "label": "Cotacoes + historico (Yahoo)",
-  "last_ok": "2026-12-29T17:04:11+00:00",
+  "last_ok": "2026-12-30T18:44:54+00:00",
   "max_age_h": 36,
   "n": 29,
   "source": "prices",
   "status": "ok",
-  "ts": "2026-12-29T17:04:11+00:00"
+  "ts": "2026-12-30T18:44:54+00:00"
  },
  "sa": {
   "bytes": 54290,
-  "dur_s": 26.0,
+  "dur_s": 25.0,
   "erro": "",
   "fontes": null,
   "label": "Serie longa TSM/RACE/ABI/ROXO",
-  "last_ok": "2026-12-29T17:04:06+00:00",
+  "last_ok": "2026-12-30T18:44:52+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "sa",
   "status": "ok",
-  "ts": "2026-12-29T17:04:06+00:00"
+  "ts": "2026-12-30T18:44:52+00:00"
  },
  "transcripts": {
   "bytes": 3353,
-  "dur_s": 4.0,
+  "dur_s": 7.0,
   "erro": "",
   "fontes": null,
   "label": "Releases oficiais (SEC 8-K)",
-  "last_ok": "2026-12-29T17:05:05+00:00",
+  "last_ok": "2026-12-30T18:45:48+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "transcripts",
   "status": "ok",
-  "ts": "2026-12-29T17:05:05+00:00"
+  "ts": "2026-12-30T18:45:48+00:00"
  },
  "us": {
   "bytes": 44757,
-  "dur_s": 203.0,
+  "dur_s": 261.0,
   "erro": "",
   "fontes": null,
   "label": "Fundamentos US (SEC)",
-  "last_ok": "2026-12-29T17:03:36+00:00",
+  "last_ok": "2026-12-30T18:44:23+00:00",
   "max_age_h": 36,
   "n": null,
   "source": "us",
   "status": "ok",
-  "ts": "2026-12-29T17:03:36+00:00"
+  "ts": "2026-12-30T18:44:23+00:00"
  }
 }

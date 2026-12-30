@@ -1,133 +1,109 @@
 {
- "asof": "29/12/2026",
+ "asof": "30/12/2026",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "A Survey of AI Agents in Financial Fraud Detection",
-   "url": "https://arxiv.org/abs/2612.42523",
-   "date": "29/12"
+   "title": "Political Cycles in AI Safety Research",
+   "url": "https://arxiv.org/abs/2612.46833",
+   "date": "30/12"
+  },
+  {
+   "p": 5,
+   "tag": "Semis",
+   "src": "arXiv q-fin",
+   "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+   "url": "https://arxiv.org/abs/2612.45624",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews",
-   "url": "https://arxiv.org/abs/2612.42986",
-   "date": "29/12"
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "url": "https://arxiv.org/abs/2612.45911",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation",
-   "url": "https://arxiv.org/abs/2612.44049",
-   "date": "29/12"
+   "title": "The Price of Intelligence: Same AI Rankings, Different Price Trends",
+   "url": "https://arxiv.org/abs/2608.29843",
+   "date": "30/12"
   },
   {
    "p": 5,
-   "tag": "AI",
+   "tag": "Semis",
    "src": "arXiv q-fin",
-   "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
-   "url": "https://arxiv.org/abs/2612.43316",
-   "date": "29/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
-   "url": "https://arxiv.org/abs/2612.44333",
-   "date": "29/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
-   "url": "https://arxiv.org/abs/2612.44627",
-   "date": "29/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Which Components of Price Impact Do AI Traders Internalize? A Composition Test",
-   "url": "https://arxiv.org/abs/2612.19340",
-   "date": "29/12"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications",
-   "url": "https://arxiv.org/abs/2504.13629",
-   "date": "29/12"
+   "title": "The Inference-Compute Frontier for Limit Order Book Prediction",
+   "url": "https://arxiv.org/abs/2606.25986",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-   "url": "https://arxiv.org/abs/2612.41563",
-   "date": "29/12"
-  },
-  {
-   "p": 5,
-   "tag": "BR/EM",
-   "src": "arXiv cs.AI",
-   "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
-   "url": "https://arxiv.org/abs/2612.41673",
-   "date": "29/12"
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "url": "https://arxiv.org/abs/2612.45484",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
-   "url": "https://arxiv.org/abs/2612.41954",
-   "date": "29/12"
+   "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+   "url": "https://arxiv.org/abs/2612.45710",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Lookup Is Not All You Need",
-   "url": "https://arxiv.org/abs/2612.42224",
-   "date": "29/12"
+   "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+   "url": "https://arxiv.org/abs/2612.45723",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-   "url": "https://arxiv.org/abs/2612.42483",
-   "date": "29/12"
+   "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+   "url": "https://arxiv.org/abs/2612.46468",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
-   "url": "https://arxiv.org/abs/2612.42621",
-   "date": "29/12"
+   "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
+   "url": "https://arxiv.org/abs/2612.46573",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance",
-   "url": "https://arxiv.org/abs/2612.43320",
-   "date": "29/12"
+   "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+   "url": "https://arxiv.org/abs/2612.46670",
+   "date": "30/12"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
-   "url": "https://arxiv.org/abs/2612.43759",
-   "date": "29/12"
+   "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+   "url": "https://arxiv.org/abs/2612.46785",
+   "date": "30/12"
+  },
+  {
+   "p": 5,
+   "tag": "AI",
+   "src": "arXiv cs.AI",
+   "title": "Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents",
+   "url": "https://arxiv.org/abs/2612.45701",
+   "date": "30/12"
   },
   {
    "p": 5,
@@ -168,6 +144,30 @@
    "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
    "url": "https://www.nber.org/papers/w36195#fromrss",
    "date": ""
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+   "url": "https://arxiv.org/abs/2612.46849",
+   "date": "30/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+   "url": "https://arxiv.org/abs/2612.45625",
+   "date": "30/12"
+  },
+  {
+   "p": 4,
+   "tag": "Equities",
+   "src": "arXiv q-fin",
+   "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+   "url": "https://arxiv.org/abs/2612.46405",
+   "date": "30/12"
   },
   {
    "p": 4,
