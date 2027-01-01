@@ -1,109 +1,109 @@
 {
- "asof": "31/12/2026",
+ "asof": "01/01/2027",
  "items": [
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
-   "url": "https://arxiv.org/abs/2612.47398",
-   "date": "31/12"
+   "title": "Markov Perfect Industry Dynamics with Deep Learning",
+   "url": "https://arxiv.org/abs/2612.49269",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
-   "url": "https://arxiv.org/abs/2612.48529",
-   "date": "31/12"
+   "title": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
+   "url": "https://arxiv.org/abs/2612.49847",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "Validating LLM-Generated Synthetic Survey Samples: A Use-Dependent Multi-Dimensional Framework for Social-Science Applications",
-   "url": "https://arxiv.org/abs/2611.00256",
-   "date": "31/12"
+   "title": "A Model of Research Competition and AI",
+   "url": "https://arxiv.org/abs/2612.50900",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "A new architecture of high-order deep neural networks that learn martingales",
-   "url": "https://arxiv.org/abs/2505.03789",
-   "date": "31/12"
+   "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+   "url": "https://arxiv.org/abs/2612.50030",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv q-fin",
-   "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?",
-   "url": "https://arxiv.org/abs/2607.20781",
-   "date": "31/12"
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "url": "https://arxiv.org/abs/2612.45911",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
-   "url": "https://arxiv.org/abs/2612.48039",
-   "date": "31/12"
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "url": "https://arxiv.org/abs/2612.49295",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Can Large Language Models Learn to Infer Changing Latent States?",
-   "url": "https://arxiv.org/abs/2612.48188",
-   "date": "31/12"
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "url": "https://arxiv.org/abs/2612.49363",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ChemScientistBench: can AI agents work as computational chemists?",
-   "url": "https://arxiv.org/abs/2612.48285",
-   "date": "31/12"
+   "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+   "url": "https://arxiv.org/abs/2612.49532",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Can LLM agents collaborate rationally under a budget?",
-   "url": "https://arxiv.org/abs/2612.48433",
-   "date": "31/12"
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+   "url": "https://arxiv.org/abs/2612.51184",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
-   "url": "https://arxiv.org/abs/2612.48867",
-   "date": "31/12"
+   "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+   "url": "https://arxiv.org/abs/2612.50896",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "AI Agents Replacing Human Players: Application in Game Balancing",
-   "url": "https://arxiv.org/abs/2612.48927",
-   "date": "31/12"
+   "title": "OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System",
+   "url": "https://arxiv.org/abs/2409.07497",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.47304",
-   "date": "31/12"
+   "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
+   "url": "https://arxiv.org/abs/2603.11987",
+   "date": "01/01"
   },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
-   "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
-   "url": "https://arxiv.org/abs/2612.47363",
-   "date": "31/12"
+   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "url": "https://arxiv.org/abs/2612.40894",
+   "date": "01/01"
   },
   {
    "p": 5,
@@ -149,25 +149,25 @@
    "p": 4,
    "tag": "Macro/Rates",
    "src": "arXiv q-fin",
-   "title": "Monetary Policy and Informal Labor Markets",
-   "url": "https://arxiv.org/abs/2612.47244",
-   "date": "31/12"
+   "title": "Risk and ambiguity in linear credibility",
+   "url": "https://arxiv.org/abs/2612.49758",
+   "date": "01/01"
   },
   {
    "p": 4,
    "tag": "Equities",
    "src": "arXiv q-fin",
-   "title": "Beyond the Bargain: Status Orientation, Decision Agency, and Consumer Haggling Frequency",
-   "url": "https://arxiv.org/abs/2612.47353",
-   "date": "31/12"
+   "title": "Stability of Linear Models Under Temporal Aggregation",
+   "url": "https://arxiv.org/abs/2612.50470",
+   "date": "01/01"
   },
   {
    "p": 4,
-   "tag": "Equities",
+   "tag": "Macro/Rates",
    "src": "arXiv q-fin",
-   "title": "The Price of Protection Against Adverse Residual Correlations",
-   "url": "https://arxiv.org/abs/2612.47527",
-   "date": "31/12"
+   "title": "An end-to-end framework for physical climate risk assessment",
+   "url": "https://arxiv.org/abs/2612.49627",
+   "date": "01/01"
   },
   {
    "p": 4,
