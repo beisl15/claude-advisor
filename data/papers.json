@@ -1,53 +1,13 @@
 {
- "asof": "01/01/2027",
+ "asof": "02/01/2027",
  "items": [
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Markov Perfect Industry Dynamics with Deep Learning",
-   "url": "https://arxiv.org/abs/2612.49269",
-   "date": "01/01"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
-   "url": "https://arxiv.org/abs/2612.49847",
-   "date": "01/01"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "A Model of Research Competition and AI",
-   "url": "https://arxiv.org/abs/2612.50900",
-   "date": "01/01"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
-   "url": "https://arxiv.org/abs/2612.50030",
-   "date": "01/01"
-  },
-  {
-   "p": 5,
-   "tag": "AI",
-   "src": "arXiv q-fin",
-   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
-   "url": "https://arxiv.org/abs/2612.45911",
-   "date": "01/01"
-  },
   {
    "p": 5,
    "tag": "AI",
    "src": "arXiv cs.AI",
    "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
    "url": "https://arxiv.org/abs/2612.49295",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -55,7 +15,7 @@
    "src": "arXiv cs.AI",
    "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
    "url": "https://arxiv.org/abs/2612.49363",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -63,7 +23,7 @@
    "src": "arXiv cs.AI",
    "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
    "url": "https://arxiv.org/abs/2612.49532",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -71,7 +31,7 @@
    "src": "arXiv cs.AI",
    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
    "url": "https://arxiv.org/abs/2612.51184",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -79,7 +39,7 @@
    "src": "arXiv cs.AI",
    "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
    "url": "https://arxiv.org/abs/2612.50896",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -87,7 +47,7 @@
    "src": "arXiv cs.AI",
    "title": "OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System",
    "url": "https://arxiv.org/abs/2409.07497",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -95,7 +55,7 @@
    "src": "arXiv cs.AI",
    "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
    "url": "https://arxiv.org/abs/2603.11987",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -103,7 +63,7 @@
    "src": "arXiv cs.AI",
    "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
    "url": "https://arxiv.org/abs/2612.40894",
-   "date": "01/01"
+   "date": "02/01"
   },
   {
    "p": 5,
@@ -144,30 +104,6 @@
    "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
    "url": "https://www.nber.org/papers/w36195#fromrss",
    "date": ""
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "arXiv q-fin",
-   "title": "Risk and ambiguity in linear credibility",
-   "url": "https://arxiv.org/abs/2612.49758",
-   "date": "01/01"
-  },
-  {
-   "p": 4,
-   "tag": "Equities",
-   "src": "arXiv q-fin",
-   "title": "Stability of Linear Models Under Temporal Aggregation",
-   "url": "https://arxiv.org/abs/2612.50470",
-   "date": "01/01"
-  },
-  {
-   "p": 4,
-   "tag": "Macro/Rates",
-   "src": "arXiv q-fin",
-   "title": "An end-to-end framework for physical climate risk assessment",
-   "url": "https://arxiv.org/abs/2612.49627",
-   "date": "01/01"
   },
   {
    "p": 4,
@@ -240,6 +176,62 @@
    "title": "FEDS Paper: The Welfare Effects of Bank Liquidity and Capital Requirements(Revised)",
    "url": "https://www.federalreserve.gov/econres/feds/the-welfare-effects-of-bank-liquidity-and-capital-requirements.htm",
    "date": "23/11"
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
+   "url": "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
+   "date": "23/11"
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska",
+   "url": "https://www.nber.org/papers/w36182#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Banks/Fintech",
+   "src": "NBER",
+   "title": "Financial Liberalizations, Booms, and Crashes -- by Maximilian Grimm, Moritz Schularick, Emil Verner",
+   "url": "https://www.nber.org/papers/w36187#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Multinational Production and Trade Policy -- by Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
+   "url": "https://www.nber.org/papers/w36190#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes -- by James R. Markusen",
+   "url": "https://www.nber.org/papers/w36191#fromrss",
+   "date": ""
+  },
+  {
+   "p": 3,
+   "tag": "Trade/Geo",
+   "src": "NBER",
+   "title": "Justifying Policies with Models: The Role of Fit -- by Chad W. Kendall, Pascal Nieder, Jakob Weber",
+   "url": "https://www.nber.org/papers/w36197#fromrss",
+   "date": ""
+  },
+  {
+   "p": 2,
+   "tag": "Macro",
+   "src": "Fed (FEDS)",
+   "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
+   "url": "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm",
+   "date": "28/12"
   }
  ]
 }
